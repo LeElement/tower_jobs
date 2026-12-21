@@ -3,7 +3,7 @@
 # Reads boards.json, keeps fresh US postings that could fit profile.md,
 # scores each new one once (GitHub Models if available, keywords if not),
 # and writes data/jobs.json for index.html. Descriptions are never stored.
-import hashlib, json, os, re, sys, time
+import hashlib, html, json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 from urllib import request, error
 from urllib.parse import quote
@@ -19,6 +19,7 @@ MAX_AI_CALLS = 60        # free tier is about 150 requests a day; leave room
 AI_BATCH = 6             # postings per AI request
 AI_MODEL = os.environ.get("AI_MODEL", "openai/gpt-4.1-mini")
 NOW = datetime.now(timezone.utc)
+RULES = 3                # grading rules version; rows graded under another are graded again
 
 
 def log(*a):
@@ -43,9 +44,8 @@ def fetch_json(url, body=None, timeout=30):
 
 # HTML to plain text, entities flattened.
 def plain(s):
-    s = re.sub(r"<[^>]+>", " ", str(s or ""))
-    for a, b in (("&amp;", "&"), ("&nbsp;", " "), ("&lt;", "<"), ("&gt;", ">"), ("&#39;", "'"), ("&quot;", '"')):
-        s = s.replace(a, b)
+    s = html.unescape(str(s or ""))          # Greenhouse sends its HTML escaped
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s))
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -82,7 +82,7 @@ TITLE_FIT = re.compile(
     r"biolog|biotech|pharma|clinical|regulatory|research", re.I)
 TITLE_SENIOR = re.compile(
     r"\b(senior|sr\.?|principal|staff|lead|manager|mgr|director|head|vp|vice president|president|"
-    r"chief|fellow|supervisor|architect)\b|\b(II|III|IV|2|3|4)\s*$|\b(II|III|IV)\b", re.I)
+    r"chief|fellow|supervisor|architect|leader|sme|subject matter expert|expert)\b|\b(II|III|IV|2|3|4)\s*$|\b(II|III|IV)\b", re.I)
 TITLE_OFF = re.compile(
     r"\bsales\b|account (executive|manager)|marketing|finance|accountant|account(ing)?\b|"
     r"\bnurse\b|\brn\b|\blpn\b|physician|pharmacist|\bmd\b|software|developer|\bit\b|"
@@ -123,8 +123,14 @@ def is_us(loc, board_said_us=False):
     return bool(re.search(r"remote|\d+\s+locations?", loc, re.I))
 
 
+NOT_A_JOB = re.compile(r"talent community|submit your resume|interested in|general application|future opportunit|"
+                       r"expression of interest|join our talent", re.I)
+
+
 def keep_title(title):
     t = str(title or "")
+    if NOT_A_JOB.search(t):
+        return False
     if TITLE_OFF.search(t):
         return False
     if TITLE_SENIOR.search(t) and not TITLE_INTERN.search(t):
@@ -220,11 +226,16 @@ def workday_text(row):
 # ── scoring ─────────────────────────────────────────────────────────────────
 # Keyword scoring, built from his résumé. Each rule: (pattern, points, reason shown on the page).
 TITLE_RULES = [
-    (r"process (engineer|development|scientist)|bioprocess|upstream|downstream|ms&t|msat|"
-     r"manufacturing (science|engineer)|technical operations|tech ops|drug (substance|product)|scale.?up|"
+    (r"process (engineer|development|scientist|associate|technician)|bioprocess|ms&t|msat|"
+     r"manufacturing (science|engineer)|technical operations|tech ops|scale.?up|"
+     r"(up|down)stream.{0,40}(process|manufactur|development|purification|cell culture)|"
+     r"(process|manufactur|development).{0,40}(up|down)stream|"
+     r"drug (substance|product).{0,40}(process|manufactur|development)|(process|manufactur|development).{0,40}drug (substance|product)|"
      r"cell culture|purification|fermentation|biochemical|chemical engineer", 32, "process / bioprocess work, your main field"),
-    (r"validation|qualification|c&q|commissioning", 22, "validation work, common first job for ChemE grads"),
-    (r"development program|rotational|leadership program|new grad|university grad|college grad|early career|entry.?level", 18, "made for new graduates"),
+    (r"validation|qualification|c&q|\bcqv\b|commissioning", 26, "validation work, common first job for ChemE grads"),
+    (r"rotational|leadership (development )?program|(engineering|technical|manufacturing|operations|graduate|early career) "
+     r"(development )?program|new grad|university grad|college grad|early career|entry.?level", 28, "made for new graduates"),
+    (r"undergrad", 8, "open to undergraduates"),
     (r"manufacturing (associate|technician|specialist)|production (associate|technician)|bioprocess associate", 16, "hands-on manufacturing role"),
     (r"quality engineer|\bqc engineer|quality assurance associate|\bqa (associate|specialist)", 14, "quality role in a plant"),
     (r"\bengineer\b", 10, ""),
@@ -240,6 +251,12 @@ TITLE_PENALTIES = [
     (r"commercial|marketing|finance|business analyst|strategy|sales", 35, "business role"),
     (r"software|electrical|mechanical engineer|firmware|\bit\b|cyber|data scien|machine learning", 20, "different engineering field"),
     (r"part.?time|weekend|night shift|2nd shift|3rd shift", 8, "part-time or shift work"),
+    (r"returnship", 30, "returnship, for people coming back after a career break"),
+    (r"field specialist|application specialist|oncology specialist|science liaison|reimbursement|clinical data|"
+     r"service engineer|solutions engineer|field application", 30, "sales or clinical-support role"),
+    (r"clinical lab|medical lab|histotech|histology|phlebotom|cytotech", 30, "clinical-lab role that needs a lab license"),
+    (r"mechatronic|robotic|\bai\b|helpdesk|help desk|support technician|computational|bioinformatic", 25, "different field"),
+    (r"lab (assistant|assitant|operator)|lab associate|material control|cleaning|sterilization", 10, "entry lab or plant support, not engineering"),
 ]
 TEXT_RULES = [
     (r"chemical engineering|biochemical engineering|bioengineering|biological engineering", 10, "asks for a ChemE / bioengineering degree"),
@@ -258,6 +275,25 @@ TITLE_RULES = [(re.compile(p, re.I), n, w) for p, n, w in TITLE_RULES]
 TITLE_PENALTIES = [(re.compile(p, re.I), n, w) for p, n, w in TITLE_PENALTIES]
 
 
+PAY_RANGE = re.compile(r"\$\s?(\d{1,3}(?:,\d{3})+|\d{2,3}(?:\.\d{2})?)\s*(k)?\s*(?:-|–|—|to)\s*\$?\s?(\d{1,3}(?:,\d{3})+|\d{2,3}(?:\.\d{2})?)\s*(k)?(\s*(?:/|per)\s*(?:hour|hr))?", re.I)
+
+
+# "$75k–$95k" or "$25–$30/hr" from the posting text, plus the top of the range per year.
+def pay_of(text):
+    for m in PAY_RANGE.finditer(text or ""):
+        lo, hi = (float(x.replace(",", "")) for x in (m.group(1), m.group(3)))
+        if m.group(2) or m.group(4):
+            lo, hi = lo * 1000, hi * 1000
+        hourly = bool(m.group(5)) or hi < 200
+        if hourly and 10 <= lo <= hi < 200:
+            txt = "$%d/hr" % round(lo) if round(lo) == round(hi) else "$%d–%d/hr" % (round(lo), round(hi))
+            return txt, int(hi * 2080)
+        if 20000 <= lo <= hi < 500000:
+            a, b = round(lo / 1000), round(hi / 1000)
+            return ("$%dk" % a if a == b else "$%dk–%dk" % (a, b)), int(hi)
+    return "", 0
+
+
 def min_years(text):
     yrs = [int(m.group(1)) for m in re.finditer(r"(\d{1,2})\s*\+?\s*(?:-|to)?\s*\d{0,2}\s*\+?\s*years?", text or "", re.I)
            if int(m.group(1)) < 20]
@@ -267,7 +303,7 @@ def min_years(text):
 # (score 0-100, one plain sentence why). Title counts most; the posting text adjusts it.
 def keyword_score(row, text):
     title, text = row["title"], text or ""
-    s, good, bad = 35, [], []
+    s, good, bad = 30, [], []
     best = 0
     for rx, pts, why in TITLE_RULES:
         if rx.search(title):
@@ -356,12 +392,13 @@ HEALTH_COS = {"Medtronic", "Stryker", "BD", "Baxter", "Abbott", "Butterfly Netwo
               "Dexcom", "Insulet", "Smith+Nephew", "GE HealthCare", "Cardinal Health", "McKesson"}
 
 
-# Every category a posting fits; the title counts double so one stray word in the text doesn't tag it.
+# Categories come from the title. Only a title that names no area borrows the posting's
+# strongest one or two areas, and only when the text keeps coming back to them.
 def cats_of(title, text, company):
-    out = []
-    for k, rx in CATS.items():
-        if rx.search(title) or len(rx.findall(text or "")) >= 2:
-            out.append(k)
+    out = [k for k, rx in CATS.items() if rx.search(title)]
+    if not out and text:
+        hits = sorted(((len(rx.findall(text)), k) for k, rx in CATS.items()), reverse=True)
+        out = [k for n, k in hits[:2] if n >= 4]
     if company in HEALTH_COS and "health" not in out:
         out.append("health")
     return out
@@ -430,7 +467,8 @@ def main():
     log("candidates:", len(found))
 
     # Score what has no score yet.
-    todo = [r for r in found.values() if "score" not in prev.get(r["id"], {})]
+    # Grade what is new, or was graded under older rules (bump RULES when the rules change).
+    todo = [r for r in found.values() if prev.get(r["id"], {}).get("v") != RULES]
     for r in todo:
         if "detail" in r and "text" not in r:
             time.sleep(WD_DELAY)
@@ -454,9 +492,11 @@ def main():
     for r in found.values():
         p = prev.get(r["id"], {})
         row = {k: r.get(k, "") for k in ("id", "company", "title", "location", "url", "posted", "firstSeen")}
-        if "score" in p and p.get("by") == "ai":
-            row.update({k: p[k] for k in ("score", "why", "kind", "by", "years") if k in p})
-        elif r["id"] in scored:
+        if p.get("v") == RULES:          # graded already, with the posting text: keep it
+            row.update({k: p[k] for k in ("score", "why", "kind", "by", "years", "pay", "payHigh", "cats", "v") if k in p})
+            jobs.append(row)
+            continue
+        if r["id"] in scored:
             row.update(scored[r["id"]], by="ai")
         else:
             sc, why = keyword_score(r, r.get("_text", ""))
@@ -464,7 +504,9 @@ def main():
                        kind="internship" if TITLE_INTERN.search(r["title"]) or "intern" in str(r.get("timeType")).lower() else "full-time")
         if r.get("_text"):
             row["years"] = min_years(r["_text"])
-        row["cats"] = sorted(set(p.get("cats", [])) | set(cats_of(r["title"], r.get("_text") or r.get("text", ""), r["company"])))
+            row["pay"], row["payHigh"] = pay_of(r["_text"])
+            row["v"] = RULES             # only a grade that read the posting is final
+        row["cats"] = cats_of(r["title"], r.get("_text", ""), r["company"])
         jobs.append(row)
 
     # Rows that vanished from this run but are still recent stay (a board can fail for a day).

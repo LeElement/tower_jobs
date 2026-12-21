@@ -40,7 +40,7 @@ header p{margin:0;color:var(--soft)}
 .filters{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:12px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .row label{font-size:14px;color:var(--soft)}
-#q{flex:1;min-width:200px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--field)}
+#q{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--field)}
 select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--field)}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .seg button{border:0;background:var(--field);padding:8px 12px;cursor:pointer;border-right:1px solid var(--line)}
@@ -49,7 +49,7 @@ select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;backgroun
 .linkish{border:0;background:none;padding:0;color:var(--green);cursor:pointer;font-weight:700}
 .more{display:none;gap:14px;border-top:1px solid var(--line);padding-top:12px}
 .more.open{display:grid}
-.more h3{margin:0 0 6px;font-size:14px;font-weight:700}
+.filters h3{margin:0 0 6px;font-size:14px;font-weight:700;color:var(--soft)}
 .more .hint{font-weight:400;color:var(--soft)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);background:var(--field);border-radius:999px;padding:4px 11px;font-size:14px;cursor:pointer}
@@ -78,9 +78,6 @@ select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;backgroun
 .act.apply{margin-left:auto;background:var(--solid);color:var(--on-solid);border-color:var(--solid);text-decoration:none}
 .empty{padding:40px 10px;text-align:center;color:var(--soft)}
 
-footer{margin-top:36px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px}
-footer details{margin-top:8px}
-footer ul{columns:2;padding-left:18px}
 @media (max-width:560px){
   #theme{position:static;float:right}
   header{position:relative}
@@ -89,79 +86,76 @@ header h1{font-size:28px}
   .job{grid-template-columns:1fr}
   .match{text-align:left;display:flex;gap:8px;align-items:baseline}
   .act.apply{margin-left:0}
-  footer ul{columns:1}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <button id="theme" aria-label="Switch light or dark mode">Dark mode</button>
+    <button id="theme" aria-label="Switch light or dark mode">Dark</button>
     <h1>Tower Jobs</h1>
-    <p>Pharma, biotech and healthcare openings, posted in the last two weeks. New ones arrive every morning.</p>
     <p id="updated"></p>
   </header>
 
   <div class="tabs" role="group" aria-label="Lists">
-    <button class="tab" data-tab="new" aria-pressed="true">To look at<b id="c-new"></b></button>
+    <button class="tab" data-tab="new" aria-pressed="true">Jobs<b id="c-new"></b></button>
     <button class="tab" data-tab="saved" aria-pressed="false">Saved<b id="c-saved"></b></button>
     <button class="tab" data-tab="applied" aria-pressed="false">Applied<b id="c-applied"></b></button>
     <button class="tab" data-tab="hidden" aria-pressed="false">Hidden<b id="c-hidden"></b></button>
   </div>
 
   <section class="filters" aria-label="Filters">
-    <div class="row">
-      <input id="q" type="search" placeholder="Search titles and companies, e.g. process, Pfizer">
-    </div>
-    <div>
-      <div class="chips" id="cats" role="group" aria-label="Categories"></div>
-    </div>
+    <input id="q" type="search" placeholder="Search">
+    <div class="chips" id="cats" role="group" aria-label="Categories"></div>
     <div class="row">
       <div class="seg" id="kind" role="group" aria-label="Job type">
         <button data-v="all">All</button><button data-v="full-time">Full-time</button><button data-v="internship">Internships</button>
       </div>
+    </div>
+    <div class="row">
       <label>Posted <select id="days">
-        <option value="3">last 3 days</option><option value="7">last week</option><option value="14">last 2 weeks</option>
+        <option value="3">3 days</option><option value="7">1 week</option><option value="14">2 weeks</option>
       </select></label>
       <label>Match <select id="min">
-        <option value="0">any</option><option value="40">okay or better</option><option value="60">good or better</option><option value="75">great only</option>
+        <option value="0">any</option><option value="35">okay+</option><option value="50">good+</option><option value="65">great</option>
+      </select></label>
+      <label>Experience <select id="yrs">
+        <option value="99">any</option><option value="1">0&ndash;1 yr</option><option value="2">up to 2 yr</option>
+      </select></label>
+      <label>Pay <select id="pay">
+        <option value="0">any</option><option value="50000">$50k+</option><option value="65000">$65k+</option><option value="80000">$80k+</option>
       </select></label>
       <label>Sort <select id="sort">
         <option value="match">best match</option><option value="new">newest</option>
       </select></label>
     </div>
+    <div>
+      <h3>Location</h3>
+      <div class="chips" id="states"></div>
+    </div>
     <div class="row">
-      <button class="linkish" id="moreBtn" aria-expanded="false">More filters</button>
-      <button class="linkish" id="reset" style="margin-left:auto">Reset filters</button>
+      <button class="linkish" id="moreBtn" aria-expanded="false">Companies &amp; words</button>
+      <button class="linkish" id="reset" style="margin-left:auto">Reset</button>
     </div>
     <div class="more" id="more">
       <div>
-        <h3>States <span class="hint">(pick any; none picked means everywhere)</span></h3>
-        <div class="chips" id="states"></div>
-      </div>
-      <div>
-        <h3>Companies <span class="hint">(tap to hide one)</span></h3>
+        <h3>Companies</h3>
         <div class="chips" id="companies"></div>
       </div>
       <div>
-        <h3>Hide titles with these words <span class="hint">(commas between)</span></h3>
-        <input id="hideWords" placeholder="e.g. quality, clinical, technician">
+        <h3>Hide titles with</h3>
+        <input id="hideWords" placeholder="e.g. quality, technician">
       </div>
     </div>
   </section>
 
   <div id="count"></div>
   <main id="list"></main>
-
-  <footer>
-    <div id="how"></div>
-    <details><summary>Companies checked</summary><ul id="sources"></ul></details>
-  </footer>
 </div>
 
 <script>
 const STORE = "towerjobs.v1";
-const DEFAULTS = {tab: "new", q: "", cats: [], kind: "all", days: 7, min: 0, sort: "match", states: [], hiddenCos: [], hideWords: ""};
+const DEFAULTS = {tab: "new", q: "", cats: [], kind: "all", days: 7, min: 0, yrs: 99, pay: 0, sort: "match", states: [], hiddenCos: [], hideWords: ""};
 const saved = JSON.parse(localStorage.getItem(STORE) || "{}");
 const S = Object.assign({}, DEFAULTS, saved.filters || {});
 const marks = saved.marks || {};                 // id -> "saved" | "applied" | "hidden"
@@ -205,7 +199,7 @@ function ago(d) {
   return n == null ? "" : n === 0 ? "today" : n === 1 ? "yesterday" : n + " days ago";
 }
 function matchWord(s) {
-  return s >= 75 ? "great match" : s >= 60 ? "good match" : s >= 40 ? "okay match" : "long shot";
+  return s >= 65 ? "great match" : s >= 50 ? "good match" : s >= 35 ? "okay match" : "long shot";
 }
 
 function passes(j, ignoreTab) {
@@ -219,6 +213,8 @@ function passes(j, ignoreTab) {
   const age = daysAgo(j.posted || j.firstSeen);
   if (age != null && age > S.days) return false;
   if ((j.score || 0) < S.min) return false;
+  if (j.years != null && j.years > S.yrs) return false;
+  if (S.pay && j.payHigh && j.payHigh < S.pay) return false;
   if (S.states.length && !j._st.some(x => S.states.includes(x))) return false;
   if (S.hiddenCos.includes(j.company)) return false;
   const words = S.hideWords.split(",").map(w => w.trim().toLowerCase()).filter(Boolean);
@@ -229,26 +225,27 @@ function passes(j, ignoreTab) {
 function card(j) {
   const m = marks[j.id];
   const isNew = lastVisit && j.firstSeen > lastVisit && !m;
-  const great = (j.score || 0) >= 75 ? " great" : "";
+  const great = (j.score || 0) >= 65 ? " great" : "";
   const where = j.location || "Location not listed";
   return `<article class="job" data-id="${esc(j.id)}">
     <div>
       <h2><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
       <div class="meta">${esc(j.company)} · ${esc(where)}${j.posted || j.firstSeen ? " · posted " + ago(j.posted || j.firstSeen) : ""}</div>
-      ${j.why ? `<p class="why">${esc(j.why)}</p>` : ""}
+      ${j.why ? `<p class="why">${esc(j.why.split("; ")[0].replace(/\.$/, ""))}</p>` : ""}
       <div class="tags">
         ${isNew ? '<span class="tag new">New</span>' : ""}
         <span class="tag">${j.kind === "internship" ? "Internship" : "Full-time"}</span>
         ${(j.cats || []).map(c => `<span class="tag">${(CATS.find(x => x[0] === c) || [c, c])[1]}</span>`).join("")}
-        ${j.years != null && j.years > 0 ? `<span class="tag">asks ${j.years}+ yr</span>` : ""}
+        ${j.pay ? `<span class="tag">${esc(j.pay)}</span>` : ""}
+        ${j.years != null && j.years > 0 ? `<span class="tag">${j.years}+ yr</span>` : ""}
       </div>
     </div>
     <div class="match${great}"><div class="n">${j.score ?? "–"}</div><div class="w">${matchWord(j.score || 0)}</div></div>
     <div class="acts">
       <button class="act${m === "saved" ? " on" : ""}" data-mark="saved">${m === "saved" ? "Saved" : "Save"}</button>
-      <button class="act${m === "applied" ? " on" : ""}" data-mark="applied">${m === "applied" ? "Applied" : "I applied"}</button>
-      <button class="act${m === "hidden" ? " on" : ""}" data-mark="hidden">${m === "hidden" ? "Hidden" : "Not for me"}</button>
-      <a class="act apply" href="${esc(j.url)}" target="_blank" rel="noopener">Open posting</a>
+      <button class="act${m === "applied" ? " on" : ""}" data-mark="applied">Applied</button>
+      <button class="act${m === "hidden" ? " on" : ""}" data-mark="hidden">Hide</button>
+      <a class="act apply" href="${esc(j.url)}" target="_blank" rel="noopener">Open</a>
     </div>
   </article>`;
 }
@@ -264,10 +261,7 @@ function render() {
     ? (a, b) => (b.posted || b.firstSeen).localeCompare(a.posted || a.firstSeen) || b.score - a.score
     : (a, b) => (b.score || 0) - (a.score || 0) || (b.posted || b.firstSeen).localeCompare(a.posted || a.firstSeen));
   $("#count").textContent = rows.length + (rows.length === 1 ? " job" : " jobs");
-  const empty = {new: "Nothing matches these filters. Try widening them, or press Reset filters.",
-                 saved: "Nothing saved yet. Press Save on a job to keep it here.",
-                 applied: "Jobs you mark as applied will show up here.",
-                 hidden: "Jobs you mark Not for me go here, in case you change your mind."}[S.tab];
+  const empty = {new: "No matches.", saved: "Nothing saved.", applied: "Nothing yet.", hidden: "Nothing hidden."}[S.tab];
   $("#list").innerHTML = rows.length ? rows.map(card).join("") : `<p class="empty">${empty}</p>`;
 }
 
@@ -277,6 +271,8 @@ function syncControls() {
   $("#days").value = String(S.days);
   $("#min").value = String(S.min);
   $("#sort").value = S.sort;
+  $("#yrs").value = String(S.yrs);
+  $("#pay").value = String(S.pay);
   $("#hideWords").value = S.hideWords;
   const catCount = {};
   for (const j of DATA.jobs) if ((marks[j.id] || "new") === "new") (j.cats || []).forEach(c => catCount[c] = (catCount[c] || 0) + 1);
@@ -285,7 +281,7 @@ function syncControls() {
   const stCount = {}, coCount = {};
   for (const j of DATA.jobs) { j._st.forEach(s => stCount[s] = (stCount[s] || 0) + 1); coCount[j.company] = (coCount[j.company] || 0) + 1; }
   $("#states").innerHTML = Object.keys(stCount).sort((a, b) => a === "Remote" ? -1 : b === "Remote" ? 1 : (STATES[a] || a).localeCompare(STATES[b] || b))
-    .map(s => `<button class="chip" data-st="${s}" aria-pressed="${S.states.includes(s)}">${s === "Remote" ? "Remote" : STATES[s]} ${stCount[s]}</button>`).join("");
+    .map(s => `<button class="chip" data-st="${s}" aria-pressed="${S.states.includes(s)}">${s === "Remote" ? "Remote" : s} ${stCount[s]}</button>`).join("");
   $("#companies").innerHTML = Object.keys(coCount).sort()
     .map(c => `<button class="chip${S.hiddenCos.includes(c) ? " off" : ""}" data-co="${esc(c)}">${esc(c)} ${coCount[c]}</button>`).join("");
 }
@@ -297,6 +293,8 @@ $("#kind").addEventListener("click", e => { if (e.target.dataset.v) set("kind", 
 $("#days").addEventListener("change", e => set("days", +e.target.value));
 $("#min").addEventListener("change", e => set("min", +e.target.value));
 $("#sort").addEventListener("change", e => set("sort", e.target.value));
+$("#yrs").addEventListener("change", e => set("yrs", +e.target.value));
+$("#pay").addEventListener("change", e => set("pay", +e.target.value));
 $("#hideWords").addEventListener("input", e => { S.hideWords = e.target.value; persist(); render(); });
 document.querySelector(".tabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if (t) set("tab", t.dataset.tab); });
 $("#cats").addEventListener("click", e => {
@@ -315,7 +313,7 @@ $("#companies").addEventListener("click", e => {
 $("#moreBtn").addEventListener("click", e => {
   const open = $("#more").classList.toggle("open");
   e.target.setAttribute("aria-expanded", open);
-  e.target.textContent = open ? "Fewer filters" : "More filters";
+
 });
 $("#reset").addEventListener("click", () => { Object.assign(S, DEFAULTS, {tab: S.tab}); persist(); syncControls(); render(); });
 $("#list").addEventListener("click", e => {
@@ -325,7 +323,7 @@ $("#list").addEventListener("click", e => {
   persist(); render();
 });
 
-function themeLabel(){ $("#theme").textContent = document.documentElement.classList.contains("dark") ? "Light mode" : "Dark mode"; }
+function themeLabel(){ $("#theme").textContent = document.documentElement.classList.contains("dark") ? "Light" : "Dark"; }
 $("#theme").addEventListener("click", () => {
   const dark = document.documentElement.classList.toggle("dark");
   localStorage.setItem("towerjobs.theme", dark ? "dark" : "light"); themeLabel();
@@ -336,15 +334,9 @@ fetch("data/jobs.json?" + Date.now()).then(r => r.json()).then(d => {
   DATA = d;
   d.jobs.forEach(j => j._st = statesOf(j.location));
   const up = new Date(d.updated);
-  $("#updated").textContent = "Last updated " + up.toLocaleString([], {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) + ".";
-  const ok = d.sources.filter(s => s.ok).length;
-  $("#how").textContent = `Checked ${ok} company job boards this morning. ` +
-    (d.scoring === "ai" ? "The match number is an AI's read of each posting against your résumé, out of 100." :
-     "The match number comes from keywords in each posting compared with your résumé, out of 100.") +
-    " Saved, applied and hidden jobs are kept on this device only.";
-  $("#sources").innerHTML = d.sources.map(s => `<li>${esc(s.company)}${s.ok ? "" : " (could not be read today)"}</li>`).join("");
+  $("#updated").textContent = "Updated " + up.toLocaleString([], {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"});
   syncControls(); render();
-}).catch(() => { $("#list").innerHTML = '<p class="empty">The job list did not load. Try refreshing in a minute.</p>'; });
+}).catch(() => { $("#list").innerHTML = '<p class="empty">Didn\'t load. Refresh.</p>'; });
 </script>
 </body>
 </html>
