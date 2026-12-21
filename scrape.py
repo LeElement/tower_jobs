@@ -133,8 +133,8 @@ def keep_title(title):
 
 
 # ── sources ─────────────────────────────────────────────────────────────────
-WD_QUERIES = (("engineer", 2), ("intern", 2), ("associate", 2), ("process", 1), ("manufacturing", 1),
-              ("scientist", 1), ("graduate", 1), ("quality", 1), ("co-op", 1), ("validation", 1))
+WD_QUERIES = (("intern", 2), ("engineer", 2), ("associate", 1), ("process", 1), ("manufacturing", 1),
+              ("graduate", 1), ("co-op", 1))
 WD_PART = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 
 
