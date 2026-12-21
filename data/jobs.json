@@ -1,0 +1,874 @@
+{
+ "updated": "2026-12-21T19:50:05+00:00",
+ "freshDays": 14,
+ "scoring": "keywords",
+ "sources": [
+  {
+   "company": "Pfizer",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Amgen",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Gilead",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Moderna",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Vertex",
+   "ok": true,
+   "seen": 134
+  },
+  {
+   "company": "Regeneron",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Merck",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Novartis",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "GSK",
+   "ok": true,
+   "seen": 34
+  },
+  {
+   "company": "AstraZeneca",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Sanofi",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Genentech / Roche",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Johnson & Johnson",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Thermo Fisher",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Danaher",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Illumina",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Medtronic",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Stryker",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "BD",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Baxter",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Abbott",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Zoetis",
+   "ok": true,
+   "seen": 72
+  },
+  {
+   "company": "IQVIA",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Ginkgo Bioworks",
+   "ok": true,
+   "seen": 16
+  },
+  {
+   "company": "Beam Therapeutics",
+   "ok": true,
+   "seen": 35
+  },
+  {
+   "company": "Recursion",
+   "ok": true,
+   "seen": 28
+  },
+  {
+   "company": "Generate Biomedicines",
+   "ok": true,
+   "seen": 13
+  },
+  {
+   "company": "Natera",
+   "ok": true,
+   "seen": 203
+  },
+  {
+   "company": "Twist Bioscience",
+   "ok": true,
+   "seen": 69
+  },
+  {
+   "company": "AbCellera",
+   "ok": true,
+   "seen": 39
+  },
+  {
+   "company": "Adaptive Biotechnologies",
+   "ok": true,
+   "seen": 24
+  },
+  {
+   "company": "Freenome",
+   "ok": true,
+   "seen": 29
+  },
+  {
+   "company": "Arvinas",
+   "ok": true,
+   "seen": 5
+  },
+  {
+   "company": "Culture Biosciences",
+   "ok": true,
+   "seen": 1
+  },
+  {
+   "company": "Outset Medical",
+   "ok": true,
+   "seen": 28
+  },
+  {
+   "company": "Butterfly Network",
+   "ok": true,
+   "seen": 16
+  },
+  {
+   "company": "Axogen",
+   "ok": true,
+   "seen": 73
+  },
+  {
+   "company": "Asimov",
+   "ok": true,
+   "seen": 10
+  }
+ ],
+ "jobs": [
+  {
+   "id": "ed340c09985c",
+   "company": "Vertex",
+   "title": "Spring Co-Op 2027, Supply Chain Master Data Management",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-Co-Op-2027--Supply-Chain-Master-Data-Management_REQ-31000-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 95,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "cd382c2b460f",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Process Chemistry, MSAT - PhD",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Process-Chemistry--MSAT---PhD_REQ-31313-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 91,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "11a28d384640",
+   "company": "GSK",
+   "title": "Associate Scientist Downstream Process Development, Biopharm Drug Substance Development",
+   "location": "USA - Pennsylvania - King of Prussia",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---King-of-Prussia/Associate-Scientist-Downstream-Process-Development--Biopharm-Drug-Substance-Development_453571",
+   "posted": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "score": 82,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "0dd7c046e07e",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 81,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "3cda2eaf33eb",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Drug Metabolism & Pharmacokinetics",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 81,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "5b739dd7872c",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Analytical Development Drug Substance Control Strategy",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 81,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "dab1289b456c",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Process Chemistry - San Diego",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Process-Chemistry---San-Diego_REQ-31307-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 79,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "04fa477d80ad",
+   "company": "Vertex",
+   "title": "Spring 2027 Co-Op, Protein Sciences",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Spring-2027-Co-Op--Protein-Sciences_REQ-31303",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 75,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "2236e6630205",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Medicinal Chemistry",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Medicinal-Chemistry_REQ-32000-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 71,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "7577572e3385",
+   "company": "Natera",
+   "title": "Associate Service Engineer",
+   "location": "Austin, TX",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6277461004",
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-21",
+   "score": 64,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 1
+  },
+  {
+   "id": "3fc0aed23d49",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Tax Department",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Tax-Department_REQ-31400-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 61,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "258288eec287",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Clinical Monitoring",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 61,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "ac3a0e5d69a6",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Clinical Data Management",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 61,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "c86b10a8aa61",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Patient and Site Engagement",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 61,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "3ae98b51091d",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Structural and Physical Characterization",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 61,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "44629aa01573",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote)",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 61,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "252b1ccd272b",
+   "company": "Asimov",
+   "title": "Research Associate, Cell Line Development (Contractor)",
+   "location": "Boston, MA",
+   "url": "https://jobs.ashbyhq.com/asimov/1d3a84b1-3924-4e87-8e9f-31728b18820c",
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-21",
+   "score": 60,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 1
+  },
+  {
+   "id": "6a646d3c4356",
+   "company": "Natera",
+   "title": "QC Reagent Associate I",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6283958004",
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-21",
+   "score": 54,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 1
+  },
+  {
+   "id": "9092f09cab08",
+   "company": "Vertex",
+   "title": "Summer 2027 Internship, Biostatistics",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Internship--Biostatistics_REQ-30725-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 51,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "78dc45f9e903",
+   "company": "Vertex",
+   "title": "Vertex Spring 2027 Co-op, Community Affairs",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Vertex-Spring-2027-Co-op--Community-Affairs_REQ-31302",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 51,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "5e1c0ac400c7",
+   "company": "GSK",
+   "title": "MSAT Technology SME",
+   "location": "USA - Pennsylvania - Marietta",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---Marietta/MSAT-Technology-SME_452086",
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-21",
+   "score": 49,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "907405bddc1e",
+   "company": "Vertex",
+   "title": "High Throughput Biology Research Scientist",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/High-Throughput-Biology-Research-Scientist_REQ-30701",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 48,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 0
+  },
+  {
+   "id": "a519f94d0a15",
+   "company": "Vertex",
+   "title": "DMPK Research Scientist",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 46,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 0
+  },
+  {
+   "id": "a889a8d48655",
+   "company": "Axogen",
+   "title": "Material Control Technician - 1st shift",
+   "location": "Vandalia, Ohio, United States",
+   "url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8985563002",
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-21",
+   "score": 44,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "b8fd02d648d5",
+   "company": "Axogen",
+   "title": "Material Control Technician - 2nd shift",
+   "location": "Vandalia, Ohio, United States",
+   "url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8985764002",
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-21",
+   "score": 44,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "ce2bc2ec395e",
+   "company": "Axogen",
+   "title": "Material Control Technician- 3rd shift",
+   "location": "Vandalia, Ohio, United States",
+   "url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8967018002",
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-21",
+   "score": 44,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "c374bd866327",
+   "company": "Natera",
+   "title": "Clinical Lab Associate I",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6284219004",
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-21",
+   "score": 44,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 0
+  },
+  {
+   "id": "57038b9272b2",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Chemistry/Chemical Biology",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 41,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": 18
+  },
+  {
+   "id": "dd4eb5860a15",
+   "company": "Natera",
+   "title": "Lab Associate",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6264409004",
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-21",
+   "score": 40,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 1
+  },
+  {
+   "id": "5dc8197b685c",
+   "company": "Natera",
+   "title": "Clinical Field Specialist",
+   "location": "Tyler, TX",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6285589004",
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-21",
+   "score": 40,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "97e0c4ea2501",
+   "company": "Natera",
+   "title": "Lab Assitant I",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6255364004",
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-21",
+   "score": 40,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 1
+  },
+  {
+   "id": "0f02efa22b6a",
+   "company": "Axogen",
+   "title": "Processing Technician- 2nd shift",
+   "location": "Vandalia, Ohio, United States",
+   "url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8934930002",
+   "posted": "2026-12-14",
+   "firstSeen": "2026-12-21",
+   "score": 40,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "91f875b9f971",
+   "company": "GSK",
+   "title": "AI/ML Engineer, Foundation Models of Medicine",
+   "location": "2 Locations",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---California---San-Francisco/AI-ML-Engineer----Foundation-Models-of-Medicine_453077",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-21",
+   "score": 40,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "4ff43f96eafd",
+   "company": "Zoetis",
+   "title": "Diagnostics Technical Specialist",
+   "location": "US FL Remote",
+   "url": "https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/US-FL-Remote/Diagnostic-Technical-Specialist_JR00022228-1",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-21",
+   "score": 40,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null
+  },
+  {
+   "id": "747ed3236516",
+   "company": "Twist Bioscience",
+   "title": "QA Specialist",
+   "location": "USA - Portland, OR",
+   "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8402719",
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-21",
+   "score": 32,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 4
+  },
+  {
+   "id": "3d4d43aab329",
+   "company": "Natera",
+   "title": "Associate Clinical Oncology Specialist",
+   "location": "Manhattan, NY",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6282407004",
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-21",
+   "score": 30,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 2
+  },
+  {
+   "id": "db5b86948140",
+   "company": "Natera",
+   "title": "Associate Clinical Oncology Specialist",
+   "location": "Nashville, TN",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6291336004",
+   "posted": "2026-12-14",
+   "firstSeen": "2026-12-21",
+   "score": 30,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 2
+  },
+  {
+   "id": "c28d10f122ec",
+   "company": "Zoetis",
+   "title": "Technician Expert (Samples & Logistics)",
+   "location": "2 Locations",
+   "url": "https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/Kalamazoo---Downtown-Portage-Street/Technician-Expert--Samples---Logistics-_JR00022199",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-21",
+   "score": 30,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time"
+  },
+  {
+   "id": "2276aab6880d",
+   "company": "GSK",
+   "title": "QC Compliance Specialist",
+   "location": "USA - Pennsylvania - Marietta",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---Marietta/QC-Compliance-Specialist_453343",
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-21",
+   "score": 30,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time"
+  },
+  {
+   "id": "5b28a5dab396",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Statistical Programming",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 26,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "307fe1547daa",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Epidemiology (Remote)",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 26,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "52d51791fd08",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Statistical Programming (Remote)",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 26,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "a09e47a79c5b",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Biometrics & Real World Evidence",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 26,
+   "why": "",
+   "by": "keywords",
+   "kind": "internship",
+   "years": null
+  },
+  {
+   "id": "4420dfdf0aff",
+   "company": "Natera",
+   "title": "Clinical Oncology Specialist",
+   "location": "Shreveport, LA; Tyler, TX",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6284384004",
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-21",
+   "score": 14,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 5
+  },
+  {
+   "id": "b6fb8c6e7460",
+   "company": "Natera",
+   "title": "Automation Engineer",
+   "location": "Austin, TX",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6256158004",
+   "posted": "2026-12-10",
+   "firstSeen": "2026-12-21",
+   "score": 14,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 5
+  },
+  {
+   "id": "9b47c5654f01",
+   "company": "Natera",
+   "title": "Clinical Oncology Specialist",
+   "location": "Philadelphia, PA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6294390004",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-21",
+   "score": 14,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 5
+  },
+  {
+   "id": "5425a03be8af",
+   "company": "Vertex",
+   "title": "Mechanical Engineer",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Mechanical-Engineer_REQ-30723",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 4,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 6
+  },
+  {
+   "id": "b59af19eac79",
+   "company": "GSK",
+   "title": "Clinical Scientist, Hepatology Clinical Development",
+   "location": "2 Locations",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Massachusetts---Waltham/Clinical-Scientist--Hepatology-Clinical-Development_450828",
+   "posted": "2026-12-14",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 3
+  }
+ ]
+}
