@@ -19,7 +19,7 @@ MAX_AI_CALLS = 60        # free tier is about 150 requests a day; leave room
 AI_BATCH = 6             # postings per AI request
 AI_MODEL = os.environ.get("AI_MODEL", "openai/gpt-4.1-mini")
 NOW = datetime.now(timezone.utc)
-RULES = 3                # grading rules version; rows graded under another are graded again
+RULES = 4                # grading rules version; rows graded under another are graded again
 
 
 def log(*a):
@@ -294,6 +294,39 @@ def pay_of(text):
     return "", 0
 
 
+# What on his résumé fits this job, said to him. Every line here is true of his résumé.
+FIT_TITLE = [
+    (r"process (engineer|development|scientist|associate|technician)|bioprocess|ms&t|msat|scale.?up|"
+     r"manufacturing (science|engineer)|technical operations|(up|down)stream|cell culture|purification|fermentation|"
+     r"drug (substance|product)|biochemical|chemical engineer", "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus"),
+    (r"validation|qualification|c&q|\bcqv\b|commissioning", "Your process design work and state-compliance sampling at the water plant"),
+    (r"antibod|conjugate|\badc\b|cell therap|car.?t\b|biologic|immuno", "Your antibody-drug conjugate design and CAR-T coursework in Munich"),
+    (r"water|wastewater|utilit|\bwfi\b|scada|automation|plant operations", "Your SCADA and pump-control work at Georgetown Water"),
+    (r"manufactur|production|operations|technician|operator", "Your hands-on plant operations internship at Georgetown Water"),
+    (r"quality|\bqa\b|\bqc\b|regulatory|compliance|analytical", "Your DO and pH sampling for state regulatory compliance"),
+    (r"rotational|development program|new grad|university grad|college grad|early career|entry.?level|undergrad",
+     "Made for students graduating in 2027, like you"),
+    (r"scientist|research|laborator|\blab\b|r&d", "Your bioengineering coursework: antibody engineering, bioprocess control"),
+]
+FIT_TITLE = [(re.compile(p, re.I), line) for p, line in FIT_TITLE]
+FIT_SKILLS = [("Aspen Plus", r"\baspen\b"), ("SuperPro", r"superpro"), ("MATLAB", r"matlab"), ("SCADA", r"scada"),
+              ("mass and energy balances", r"(mass|material|energy) balance"), ("reactor design", r"reactor"),
+              ("kinetics", r"kinetic"), ("technoeconomic analysis", r"techno.?economic|cost.?benefit")]
+FIT_SKILLS = [(name, re.compile(p, re.I)) for name, p in FIT_SKILLS]
+
+
+def fit_of(title, text):
+    lines = [line for rx, line in FIT_TITLE if rx.search(title)][:1]
+    skills = [name for name, rx in FIT_SKILLS if rx.search(text or "")]
+    if skills:
+        lines.append("Asks for " + " and ".join(skills[:2]) + (", both on your résumé" if len(skills) > 1 else ", which is on your résumé"))
+    elif re.search(r"chemical engineering|biochemical engineering|bioengineering|biological engineering", text or "", re.I):
+        lines.append("Asks for the engineering degree you're finishing")
+    if not lines:
+        lines = ["Your biochemical engineering degree (May 2027)"]
+    return ". ".join(lines[:2])
+
+
 def min_years(text):
     yrs = [int(m.group(1)) for m in re.finditer(r"(\d{1,2})\s*\+?\s*(?:-|to)?\s*\d{0,2}\s*\+?\s*years?", text or "", re.I)
            if int(m.group(1)) < 20]
@@ -493,14 +526,14 @@ def main():
         p = prev.get(r["id"], {})
         row = {k: r.get(k, "") for k in ("id", "company", "title", "location", "url", "posted", "firstSeen")}
         if p.get("v") == RULES:          # graded already, with the posting text: keep it
-            row.update({k: p[k] for k in ("score", "why", "kind", "by", "years", "pay", "payHigh", "cats", "v") if k in p})
+            row.update({k: p[k] for k in ("score", "why", "fit", "kind", "by", "years", "pay", "payHigh", "cats", "v") if k in p})
             jobs.append(row)
             continue
         if r["id"] in scored:
             row.update(scored[r["id"]], by="ai")
         else:
             sc, why = keyword_score(r, r.get("_text", ""))
-            row.update(score=sc, why=why, by="keywords",
+            row.update(score=sc, why=why, fit=fit_of(r["title"], r.get("_text", "")), by="keywords",
                        kind="internship" if TITLE_INTERN.search(r["title"]) or "intern" in str(r.get("timeType")).lower() else "full-time")
         if r.get("_text"):
             row["years"] = min_years(r["_text"])

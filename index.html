@@ -59,19 +59,15 @@ select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;backgroun
 #hideWords{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--field)}
 
 #count{margin:18px 2px 8px;color:var(--soft);font-size:15px}
-.job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:1fr auto;gap:4px 16px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
 .job h2{margin:0;font-size:18px;line-height:1.3}
 .job h2 a{text-decoration:none}
 .job h2 a:hover{color:var(--green)}
 .meta{color:var(--soft);font-size:15px}
-.why{margin:6px 0 0;font-size:15px}
+.why{margin:6px 0 0;font-size:15px;color:var(--green)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .tag{font-size:13px;padding:2px 9px;border-radius:6px;background:var(--grey-bg)}
 .tag.new{background:var(--amber-bg);color:var(--amber);font-weight:700}
-.match{text-align:right;min-width:92px}
-.match .n{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1}
-.match .w{font-size:13px;color:var(--soft)}
-.match.great .n{color:var(--green)}
 .acts{grid-column:1/-1;display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .act{border:1px solid var(--line);background:var(--field);border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
 .act.on{background:var(--green);border-color:var(--green);color:var(--on-solid)}
@@ -84,7 +80,6 @@ select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;backgroun
 #theme{position:absolute;top:4px;right:0;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
 header h1{font-size:28px}
   .job{grid-template-columns:1fr}
-  .match{text-align:left;display:flex;gap:8px;align-items:baseline}
   .act.apply{margin-left:0}
 }
 </style>
@@ -116,9 +111,6 @@ header h1{font-size:28px}
       <label>Posted <select id="days">
         <option value="3">3 days</option><option value="7">1 week</option><option value="14">2 weeks</option>
       </select></label>
-      <label>Match <select id="min">
-        <option value="0">any</option><option value="35">okay+</option><option value="50">good+</option><option value="65">great</option>
-      </select></label>
       <label>Experience <select id="yrs">
         <option value="99">any</option><option value="1">0&ndash;1 yr</option><option value="2">up to 2 yr</option>
       </select></label>
@@ -126,7 +118,7 @@ header h1{font-size:28px}
         <option value="0">any</option><option value="50000">$50k+</option><option value="65000">$65k+</option><option value="80000">$80k+</option>
       </select></label>
       <label>Sort <select id="sort">
-        <option value="match">best match</option><option value="new">newest</option>
+        <option value="match">best fit</option><option value="new">newest</option>
       </select></label>
     </div>
     <div>
@@ -172,6 +164,7 @@ window.addEventListener("pagehide", () => {
 
 const CATS = [["process", "Process & manufacturing"], ["rnd", "Biotech & pharma R&D"], ["quality", "Quality & regulatory"],
               ["health", "Healthcare & med devices"], ["water", "Water & plant operations"]];
+const FLOOR = 35;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 
@@ -198,9 +191,6 @@ function ago(d) {
   const n = daysAgo(d);
   return n == null ? "" : n === 0 ? "today" : n === 1 ? "yesterday" : n + " days ago";
 }
-function matchWord(s) {
-  return s >= 65 ? "great match" : s >= 50 ? "good match" : s >= 35 ? "okay match" : "long shot";
-}
 
 function passes(j, ignoreTab) {
   const m = marks[j.id] || "new";
@@ -212,7 +202,7 @@ function passes(j, ignoreTab) {
   if (S.cats.length && !(j.cats || []).some(c => S.cats.includes(c))) return false;
   const age = daysAgo(j.posted || j.firstSeen);
   if (age != null && age > S.days) return false;
-  if ((j.score || 0) < S.min) return false;
+  if ((j.score || 0) < FLOOR) return false;           // long shots never show
   if (j.years != null && j.years > S.yrs) return false;
   if (S.pay && j.payHigh && j.payHigh < S.pay) return false;
   if (S.states.length && !j._st.some(x => S.states.includes(x))) return false;
@@ -225,22 +215,19 @@ function passes(j, ignoreTab) {
 function card(j) {
   const m = marks[j.id];
   const isNew = lastVisit && j.firstSeen > lastVisit && !m;
-  const great = (j.score || 0) >= 65 ? " great" : "";
   const where = j.location || "Location not listed";
   return `<article class="job" data-id="${esc(j.id)}">
     <div>
       <h2><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
       <div class="meta">${esc(j.company)} · ${esc(where)}${j.posted || j.firstSeen ? " · posted " + ago(j.posted || j.firstSeen) : ""}</div>
-      ${j.why ? `<p class="why">${esc(j.why.split("; ")[0].replace(/\.$/, ""))}</p>` : ""}
+      ${j.fit ? `<p class="why">${esc(j.fit)}</p>` : ""}
       <div class="tags">
         ${isNew ? '<span class="tag new">New</span>' : ""}
         <span class="tag">${j.kind === "internship" ? "Internship" : "Full-time"}</span>
         ${(j.cats || []).map(c => `<span class="tag">${(CATS.find(x => x[0] === c) || [c, c])[1]}</span>`).join("")}
         ${j.pay ? `<span class="tag">${esc(j.pay)}</span>` : ""}
-        ${j.years != null && j.years > 0 ? `<span class="tag">${j.years}+ yr</span>` : ""}
       </div>
     </div>
-    <div class="match${great}"><div class="n">${j.score ?? "–"}</div><div class="w">${matchWord(j.score || 0)}</div></div>
     <div class="acts">
       <button class="act${m === "saved" ? " on" : ""}" data-mark="saved">${m === "saved" ? "Saved" : "Save"}</button>
       <button class="act${m === "applied" ? " on" : ""}" data-mark="applied">Applied</button>
@@ -269,7 +256,6 @@ function syncControls() {
   $("#q").value = S.q;
   document.querySelectorAll("#kind button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S.kind));
   $("#days").value = String(S.days);
-  $("#min").value = String(S.min);
   $("#sort").value = S.sort;
   $("#yrs").value = String(S.yrs);
   $("#pay").value = String(S.pay);
@@ -291,7 +277,6 @@ function set(k, v) { S[k] = v; persist(); syncControls(); render(); }
 $("#q").addEventListener("input", e => { S.q = e.target.value; persist(); render(); });
 $("#kind").addEventListener("click", e => { if (e.target.dataset.v) set("kind", e.target.dataset.v); });
 $("#days").addEventListener("change", e => set("days", +e.target.value));
-$("#min").addEventListener("change", e => set("min", +e.target.value));
 $("#sort").addEventListener("change", e => set("sort", e.target.value));
 $("#yrs").addEventListener("change", e => set("yrs", +e.target.value));
 $("#pay").addEventListener("change", e => set("pay", +e.target.value));
