@@ -1,47 +1,312 @@
 {
-  "workday": [
-    ["Pfizer", "pfizer", "wd1", "PfizerCareers"],
-    ["Amgen", "amgen", "wd1", "Careers"],
-    ["Gilead", "gilead", "wd1", "gileadcareers"],
-    ["Moderna", "modernatx", "wd1", "M_tx"],
-    ["Vertex", "vrtx", "wd501", "vertex_careers"],
-    ["Regeneron", "regeneron", "wd1", "careers"],
-    ["Bristol Myers Squibb", "bristolmyerssquibb", "wd5", "BMS"],
-    ["Merck", "msd", "wd5", "SearchJobs"],
-    ["Novartis", "novartis", "wd3", "Novartis_Careers"],
-    ["GSK", "gsk", "wd5", "GSKCareers"],
-    ["AstraZeneca", "astrazeneca", "wd3", "Careers"],
-    ["Sanofi", "sanofi", "wd3", "SanofiCareers"],
-    ["Genentech / Roche", "roche", "wd3", "roche-ext"],
-    ["Johnson & Johnson", "jj", "wd5", "JJ"],
-    ["Thermo Fisher", "thermofisher", "wd5", "ThermoFisherCareers"],
-    ["Danaher", "danaher", "wd1", "DanaherJobs"],
-    ["Illumina", "illumina", "wd1", "illumina-careers"],
-    ["Medtronic", "medtronic", "wd1", "MedtronicCareers"],
-    ["Stryker", "stryker", "wd1", "StrykerCareers"],
-    ["BD", "bdx", "wd1", "EXTERNAL_CAREER_SITE_USA"],
-    ["Baxter", "baxter", "wd1", "baxter"],
-    ["Abbott", "abbott", "wd5", "abbottcareers"],
-    ["Zoetis", "zoetis", "wd5", "zoetis"],
-    ["IQVIA", "iqvia", "wd1", "IQVIA"]
+ "workday": [
+  [
+   "Pfizer",
+   "pfizer",
+   "wd1",
+   "PfizerCareers"
   ],
-  "greenhouse": [
-    ["Ginkgo Bioworks", "ginkgobioworks"],
-    ["Beam Therapeutics", "beamtherapeutics"],
-    ["Recursion", "recursionpharmaceuticals"],
-    ["Generate Biomedicines", "generatebiomedicines"],
-    ["Natera", "natera"],
-    ["Twist Bioscience", "twistbioscience"],
-    ["AbCellera", "abcellera"],
-    ["Adaptive Biotechnologies", "adaptivebiotechnologies"],
-    ["Freenome", "freenome"],
-    ["Arvinas", "arvinas"],
-    ["Culture Biosciences", "culturebiosciences"],
-    ["Outset Medical", "outsetmedical"],
-    ["Butterfly Network", "butterflynetwork"],
-    ["Axogen", "axogen"]
+  [
+   "Amgen",
+   "amgen",
+   "wd1",
+   "Careers"
   ],
-  "ashby": [
-    ["Asimov", "asimov"]
+  [
+   "Gilead",
+   "gilead",
+   "wd1",
+   "gileadcareers"
+  ],
+  [
+   "Moderna",
+   "modernatx",
+   "wd1",
+   "M_tx"
+  ],
+  [
+   "Vertex",
+   "vrtx",
+   "wd501",
+   "vertex_careers"
+  ],
+  [
+   "Regeneron",
+   "regeneron",
+   "wd1",
+   "careers"
+  ],
+  [
+   "Bristol Myers Squibb",
+   "bristolmyerssquibb",
+   "wd5",
+   "BMS"
+  ],
+  [
+   "Merck",
+   "msd",
+   "wd5",
+   "SearchJobs"
+  ],
+  [
+   "Novartis",
+   "novartis",
+   "wd3",
+   "Novartis_Careers"
+  ],
+  [
+   "GSK",
+   "gsk",
+   "wd5",
+   "GSKCareers"
+  ],
+  [
+   "AstraZeneca",
+   "astrazeneca",
+   "wd3",
+   "Careers"
+  ],
+  [
+   "Sanofi",
+   "sanofi",
+   "wd3",
+   "SanofiCareers"
+  ],
+  [
+   "Genentech / Roche",
+   "roche",
+   "wd3",
+   "roche-ext"
+  ],
+  [
+   "Johnson & Johnson",
+   "jj",
+   "wd5",
+   "JJ"
+  ],
+  [
+   "Thermo Fisher",
+   "thermofisher",
+   "wd5",
+   "ThermoFisherCareers"
+  ],
+  [
+   "Danaher",
+   "danaher",
+   "wd1",
+   "DanaherJobs"
+  ],
+  [
+   "Illumina",
+   "illumina",
+   "wd1",
+   "illumina-careers"
+  ],
+  [
+   "Medtronic",
+   "medtronic",
+   "wd1",
+   "MedtronicCareers"
+  ],
+  [
+   "Stryker",
+   "stryker",
+   "wd1",
+   "StrykerCareers"
+  ],
+  [
+   "BD",
+   "bdx",
+   "wd1",
+   "EXTERNAL_CAREER_SITE_USA"
+  ],
+  [
+   "Baxter",
+   "baxter",
+   "wd1",
+   "baxter"
+  ],
+  [
+   "Abbott",
+   "abbott",
+   "wd5",
+   "abbottcareers"
+  ],
+  [
+   "Zoetis",
+   "zoetis",
+   "wd5",
+   "zoetis"
+  ],
+  [
+   "IQVIA",
+   "iqvia",
+   "wd1",
+   "IQVIA"
+  ],
+  [
+   "Takeda",
+   "takeda",
+   "wd502",
+   "External"
+  ],
+  [
+   "CSL Behring",
+   "csl",
+   "wd1",
+   "CSL_External"
+  ],
+  [
+   "Cardinal Health",
+   "cardinalhealth",
+   "wd1",
+   "EXT"
+  ],
+  [
+   "Insulet",
+   "insulet",
+   "wd5",
+   "insuletcareers"
+  ],
+  [
+   "Dexcom",
+   "dexcom",
+   "wd1",
+   "Dexcom"
+  ],
+  [
+   "Smith+Nephew",
+   "smithnephew",
+   "wd5",
+   "External"
+  ],
+  [
+   "McKesson",
+   "mckesson",
+   "wd3",
+   "External_Careers"
+  ],
+  [
+   "GE HealthCare",
+   "gehc",
+   "wd5",
+   "GEHC_ExternalSite"
+  ],
+  [
+   "Agilent",
+   "agilent",
+   "wd5",
+   "Agilent_Careers"
+  ],
+  [
+   "DuPont",
+   "dupont",
+   "wd5",
+   "Jobs"
+  ],
+  [
+   "Ecolab",
+   "ecolab",
+   "wd1",
+   "Ecolab_External"
+  ],
+  [
+   "Xylem",
+   "xylem",
+   "wd5",
+   "xylem-careers"
   ]
+ ],
+ "greenhouse": [
+  [
+   "Ginkgo Bioworks",
+   "ginkgobioworks"
+  ],
+  [
+   "Beam Therapeutics",
+   "beamtherapeutics"
+  ],
+  [
+   "Recursion",
+   "recursionpharmaceuticals"
+  ],
+  [
+   "Generate Biomedicines",
+   "generatebiomedicines"
+  ],
+  [
+   "Natera",
+   "natera"
+  ],
+  [
+   "Twist Bioscience",
+   "twistbioscience"
+  ],
+  [
+   "AbCellera",
+   "abcellera"
+  ],
+  [
+   "Adaptive Biotechnologies",
+   "adaptivebiotechnologies"
+  ],
+  [
+   "Freenome",
+   "freenome"
+  ],
+  [
+   "Arvinas",
+   "arvinas"
+  ],
+  [
+   "Culture Biosciences",
+   "culturebiosciences"
+  ],
+  [
+   "Outset Medical",
+   "outsetmedical"
+  ],
+  [
+   "Butterfly Network",
+   "butterflynetwork"
+  ],
+  [
+   "Axogen",
+   "axogen"
+  ],
+  [
+   "Alnylam",
+   "alnylampharmaceuticals"
+  ],
+  [
+   "Vaxcyte",
+   "vaxcyte"
+  ],
+  [
+   "BridgeBio",
+   "bridgebio"
+  ],
+  [
+   "Resilience",
+   "resilience"
+  ],
+  [
+   "Verve Therapeutics",
+   "verve"
+  ],
+  [
+   "Prime Medicine",
+   "primemedicine"
+  ],
+  [
+   "Caribou Biosciences",
+   "caribou"
+  ]
+ ],
+ "ashby": [
+  [
+   "Asimov",
+   "asimov"
+  ]
+ ]
 }

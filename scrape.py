@@ -352,7 +352,8 @@ CATS = {
 }
 CATS = {k: re.compile(v, re.I) for k, v in CATS.items()}
 HEALTH_COS = {"Medtronic", "Stryker", "BD", "Baxter", "Abbott", "Butterfly Network", "Outset Medical",
-              "Axogen", "Natera", "Freenome", "IQVIA", "Illumina", "Johnson & Johnson"}
+              "Axogen", "Natera", "Freenome", "IQVIA", "Illumina", "Johnson & Johnson",
+              "Dexcom", "Insulet", "Smith+Nephew", "GE HealthCare", "Cardinal Health", "McKesson"}
 
 
 # Every category a posting fits; the title counts double so one stray word in the text doesn't tag it.
