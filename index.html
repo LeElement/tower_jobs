@@ -53,6 +53,7 @@ select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;backgroun
 .more .hint{font-weight:400;color:var(--soft)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);background:var(--field);border-radius:999px;padding:4px 11px;font-size:14px;cursor:pointer}
+#cats .chip{padding:7px 14px;font-size:15px}
 .chip[aria-pressed=true]{background:var(--green-bg);border-color:var(--green);color:var(--green)}
 .chip.off{text-decoration:line-through;color:var(--soft);background:var(--grey-bg)}
 #hideWords{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--field)}
@@ -112,6 +113,9 @@ header h1{font-size:28px}
     <div class="row">
       <input id="q" type="search" placeholder="Search titles and companies, e.g. process, Pfizer">
     </div>
+    <div>
+      <div class="chips" id="cats" role="group" aria-label="Categories"></div>
+    </div>
     <div class="row">
       <div class="seg" id="kind" role="group" aria-label="Job type">
         <button data-v="all">All</button><button data-v="full-time">Full-time</button><button data-v="internship">Internships</button>
@@ -157,7 +161,7 @@ header h1{font-size:28px}
 
 <script>
 const STORE = "towerjobs.v1";
-const DEFAULTS = {tab: "new", q: "", kind: "all", days: 7, min: 0, sort: "match", states: [], hiddenCos: [], hideWords: ""};
+const DEFAULTS = {tab: "new", q: "", cats: [], kind: "all", days: 7, min: 0, sort: "match", states: [], hiddenCos: [], hideWords: ""};
 const saved = JSON.parse(localStorage.getItem(STORE) || "{}");
 const S = Object.assign({}, DEFAULTS, saved.filters || {});
 const marks = saved.marks || {};                 // id -> "saved" | "applied" | "hidden"
@@ -172,6 +176,8 @@ window.addEventListener("pagehide", () => {
   localStorage.setItem(STORE, JSON.stringify({filters: S, marks, lastVisit: new Date().toISOString().slice(0, 10)}));
 });
 
+const CATS = [["process", "Process & manufacturing"], ["rnd", "Biotech & pharma R&D"], ["quality", "Quality & regulatory"],
+              ["health", "Healthcare & med devices"], ["water", "Water & plant operations"]];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 
@@ -209,6 +215,7 @@ function passes(j, ignoreTab) {
   const q = S.q.trim().toLowerCase();
   if (q && !(j.title + " " + j.company + " " + j.location).toLowerCase().includes(q)) return false;
   if (S.kind !== "all" && j.kind !== S.kind) return false;
+  if (S.cats.length && !(j.cats || []).some(c => S.cats.includes(c))) return false;
   const age = daysAgo(j.posted || j.firstSeen);
   if (age != null && age > S.days) return false;
   if ((j.score || 0) < S.min) return false;
@@ -232,6 +239,7 @@ function card(j) {
       <div class="tags">
         ${isNew ? '<span class="tag new">New</span>' : ""}
         <span class="tag">${j.kind === "internship" ? "Internship" : "Full-time"}</span>
+        ${(j.cats || []).map(c => `<span class="tag">${(CATS.find(x => x[0] === c) || [c, c])[1]}</span>`).join("")}
         ${j.years != null && j.years > 0 ? `<span class="tag">asks ${j.years}+ yr</span>` : ""}
       </div>
     </div>
@@ -270,6 +278,10 @@ function syncControls() {
   $("#min").value = String(S.min);
   $("#sort").value = S.sort;
   $("#hideWords").value = S.hideWords;
+  const catCount = {};
+  for (const j of DATA.jobs) if ((marks[j.id] || "new") === "new") (j.cats || []).forEach(c => catCount[c] = (catCount[c] || 0) + 1);
+  $("#cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!S.cats.length}">All kinds</button>` +
+    CATS.map(([k, label]) => `<button class="chip" data-cat="${k}" aria-pressed="${S.cats.includes(k)}">${label} ${catCount[k] || 0}</button>`).join("");
   const stCount = {}, coCount = {};
   for (const j of DATA.jobs) { j._st.forEach(s => stCount[s] = (stCount[s] || 0) + 1); coCount[j.company] = (coCount[j.company] || 0) + 1; }
   $("#states").innerHTML = Object.keys(stCount).sort((a, b) => a === "Remote" ? -1 : b === "Remote" ? 1 : (STATES[a] || a).localeCompare(STATES[b] || b))
@@ -287,6 +299,11 @@ $("#min").addEventListener("change", e => set("min", +e.target.value));
 $("#sort").addEventListener("change", e => set("sort", e.target.value));
 $("#hideWords").addEventListener("input", e => { S.hideWords = e.target.value; persist(); render(); });
 document.querySelector(".tabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if (t) set("tab", t.dataset.tab); });
+$("#cats").addEventListener("click", e => {
+  const b = e.target.closest("[data-cat]"); if (!b) return;
+  const c = b.dataset.cat;
+  set("cats", !c ? [] : S.cats.includes(c) ? S.cats.filter(x => x !== c) : [...S.cats, c]);
+});
 $("#states").addEventListener("click", e => {
   const s = e.target.closest("[data-st]")?.dataset.st; if (!s) return;
   set("states", S.states.includes(s) ? S.states.filter(x => x !== s) : [...S.states, s]);

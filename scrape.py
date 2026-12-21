@@ -10,10 +10,11 @@ from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "data", "jobs.json")
+SEEN = os.path.join(HERE, "data", "seen.json")   # id -> first day seen, for boards with no posting date
 FRESH_DAYS = 14          # a posting older than this is not collected
 KEEP_DAYS = 21           # rows leave the file after this
 UA = {"User-Agent": "tower-jobs/1.0 (personal job search page)", "Accept": "application/json"}
-WD_DELAY = 1.2           # seconds between Workday requests, to stay polite
+WD_DELAY = 2.5           # seconds between Workday requests, to stay polite
 MAX_AI_CALLS = 60        # free tier is about 150 requests a day; leave room
 AI_BATCH = 6             # postings per AI request
 AI_MODEL = os.environ.get("AI_MODEL", "openai/gpt-4.1-mini")
@@ -28,14 +29,14 @@ def log(*a):
 def fetch_json(url, body=None, timeout=30):
     data = json.dumps(body).encode() if body is not None else None
     hdr = dict(UA, **({"Content-Type": "application/json"} if data else {}))
-    for attempt in range(2):
+    for wait in (20, 60, None):
         try:
             req = request.Request(url, data=data, headers=hdr)
             with request.urlopen(req, timeout=timeout) as f:
                 return json.loads(f.read().decode("utf-8", "replace"))
         except error.HTTPError as e:
-            if e.code == 429 and attempt == 0:
-                time.sleep(15)
+            if e.code == 429 and wait:
+                time.sleep(wait)
                 continue
             raise
 
@@ -217,21 +218,44 @@ def workday_text(row):
 
 
 # ── scoring ─────────────────────────────────────────────────────────────────
-FIT_WORDS = {
-    r"process engineer|process development|bioprocess|biomanufactur|upstream|downstream": 18,
-    r"manufacturing engineer|manufacturing science|ms&t|msat|technical operations|tech ops": 16,
-    r"chemical engineer|biochemical|bioengineer|biomedical engineer": 14,
-    r"validation|qualification|c&q|commissioning": 10,
-    r"cell culture|purification|fermentation|bioreactor|chromatography|aseptic|fill.?finish": 10,
-    r"development program|rotational|new grad|recent grad|university grad|college grad|entry.level|early career": 12,
-    r"aspen|superpro|matlab|mass balance|material balance|energy balance|scada|kinetics|reactor": 6,
-    r"\bgmp\b|cgmp|\bfda\b|batch record|deviation|capa": 4,
-}
-PENALTY = {
-    r"ph\.?d\.? (required|in)|doctorate required|requires? a ph\.?d": 35,
-    r"master'?s (degree )?required|m\.s\. required": 20,
-    r"licens(e|ure) required|\bpharmd\b|registered nurse": 40,
-}
+# Keyword scoring, built from his résumé. Each rule: (pattern, points, reason shown on the page).
+TITLE_RULES = [
+    (r"process (engineer|development|scientist)|bioprocess|upstream|downstream|ms&t|msat|"
+     r"manufacturing (science|engineer)|technical operations|tech ops|drug (substance|product)|scale.?up|"
+     r"cell culture|purification|fermentation|biochemical|chemical engineer", 32, "process / bioprocess work, your main field"),
+    (r"validation|qualification|c&q|commissioning", 22, "validation work, common first job for ChemE grads"),
+    (r"development program|rotational|leadership program|new grad|university grad|college grad|early career|entry.?level", 18, "made for new graduates"),
+    (r"manufacturing (associate|technician|specialist)|production (associate|technician)|bioprocess associate", 16, "hands-on manufacturing role"),
+    (r"quality engineer|\bqc engineer|quality assurance associate|\bqa (associate|specialist)", 14, "quality role in a plant"),
+    (r"\bengineer\b", 10, ""),
+    (r"associate scientist|research associate|scientist i\b", 10, "entry-level lab role"),
+    (r"antibod|conjugate|\badc\b|cell therap|car.?t\b|biologic", 8, "matches your ADC / cell-therapy coursework"),
+    (r"water|wastewater|utilit|\bwfi\b|scada|automation", 8, "matches your water-plant internship"),
+]
+TITLE_PENALTIES = [
+    (r"ph\.?d|post.?doc|doctoral|\bm\.?s\.? (student|intern)|master'?s", 45, "for PhD or master's students"),
+    (r"supply chain|master data|data management|procurement|logistics|planner|buyer", 30, "supply-chain role, not engineering"),
+    (r"pharmacolog|pharmacometric|pharmacokinetic|dmpk|biostatist|statistic|epidemiolog|medical affairs|"
+     r"medical writ|regulatory writ|pharmacovigilance|drug safety", 30, "outside your field"),
+    (r"commercial|marketing|finance|business analyst|strategy|sales", 35, "business role"),
+    (r"software|electrical|mechanical engineer|firmware|\bit\b|cyber|data scien|machine learning", 20, "different engineering field"),
+    (r"part.?time|weekend|night shift|2nd shift|3rd shift", 8, "part-time or shift work"),
+]
+TEXT_RULES = [
+    (r"chemical engineering|biochemical engineering|bioengineering|biological engineering", 10, "asks for a ChemE / bioengineering degree"),
+    (r"bachelor'?s|b\.s\.|\bbs\b in|undergraduate", 5, ""),
+    (r"aspen|superpro|mass balance|material balance|energy balance|reactor|kinetics|scada|matlab", 6, "names software or skills on your résumé"),
+    (r"\bgmp\b|cgmp|batch record|deviation|\bcapa\b", 3, ""),
+]
+TEXT_PENALTIES = [
+    (r"ph\.?d\.? (is )?required|requires? a ph\.?d|doctorate (is )?required", 35, "needs a PhD"),
+    (r"master'?s (degree )?(is )?required|requires? a master", 20, "needs a master's"),
+    (r"licens(e|ure) (is )?required|registered nurse|pharmd", 40, "needs a license"),
+]
+TEXT_RULES = [(re.compile(p, re.I), n, w) for p, n, w in TEXT_RULES]
+TEXT_PENALTIES = [(re.compile(p, re.I), n, w) for p, n, w in TEXT_PENALTIES]
+TITLE_RULES = [(re.compile(p, re.I), n, w) for p, n, w in TITLE_RULES]
+TITLE_PENALTIES = [(re.compile(p, re.I), n, w) for p, n, w in TITLE_PENALTIES]
 
 
 def min_years(text):
@@ -240,23 +264,43 @@ def min_years(text):
     return min(yrs) if yrs else None
 
 
+# (score 0-100, one plain sentence why). Title counts most; the posting text adjusts it.
 def keyword_score(row, text):
-    blob = (row["title"] + " " + text).lower()
-    s = 30
-    for pat, pts in FIT_WORDS.items():
-        if re.search(pat, blob, re.I):
-            s += pts
-    for pat, pts in PENALTY.items():
-        if re.search(pat, blob, re.I):
+    title, text = row["title"], text or ""
+    s, good, bad = 35, [], []
+    best = 0
+    for rx, pts, why in TITLE_RULES:
+        if rx.search(title):
+            best = max(best, pts)          # strongest title match counts in full,
+            s += pts if pts == best else pts // 3   # the rest a little
+            if why and len(good) < 2:
+                good.append(why)
+    for rx, pts, why in TITLE_PENALTIES:
+        if rx.search(title):
             s -= pts
+            if why:
+                bad.append(why)
+    for rx, pts, why in TEXT_RULES:
+        if rx.search(text):
+            s += pts
+            if why and len(good) < 3:
+                good.append(why)
+    for rx, pts, why in TEXT_PENALTIES:
+        if rx.search(text):
+            s -= pts
+            bad.append(why)
     y = min_years(text)
     if y is not None and y >= 3:
         s -= 30
+        bad.append("asks for %d+ years" % y)
     elif y == 2:
         s -= 10
-    if TITLE_INTERN.search(row["title"]):
-        s += 5
-    return max(0, min(100, s))
+        bad.append("asks for 2 years")
+    if not best and not text:
+        s -= 10                            # nothing to go on
+    s = max(0, min(100, s))
+    why = "; ".join((bad[:2] if s < 45 else []) + good[:2] + (bad[:1] if s >= 45 else []))
+    return s, (why[:1].upper() + why[1:] + ".") if why else ""
 
 
 AI_PROMPT = """You rate job postings for one candidate. Candidate profile:
@@ -293,6 +337,35 @@ def ai_batch(rows, profile, token):
     return out
 
 
+# ── categories (from his three résumé versions and what he asked for) ────────
+CATS = {
+    "process": r"process (engineer|development|scientist)|manufactur|production|bioprocess|upstream|downstream|"
+               r"scale.?up|ms&t|msat|technical operations|tech ops|validation|qualification|c&q|commissioning|"
+               r"chemical engineer|biochemical|fermentation|purification|cell culture|bioreactor|fill.?finish",
+    "rnd": r"antibod|conjugate|\badc\b|cell therap|car.?t\b|gene therap|biologic|protein|assay|"
+           r"research|r&d|scientist|discovery|formulation|analytical|laborator|\blab\b|immuno|oncology",
+    "water": r"water|wastewater|utilit|environmental|\behs\b|plant operations|facilit|scada|"
+             r"\bwfi\b|clean steam|hvac|automation",
+    "health": r"medical device|med.?tech|hospital|clinical|health|diagnostic|patient|surgical|"
+              r"implant|imaging|ultrasound|dialysis|nerve",
+    "quality": r"quality|\bqa\b|\bqc\b|regulatory|compliance|\bcapa\b|deviation|\bgmp\b|audit",
+}
+CATS = {k: re.compile(v, re.I) for k, v in CATS.items()}
+HEALTH_COS = {"Medtronic", "Stryker", "BD", "Baxter", "Abbott", "Butterfly Network", "Outset Medical",
+              "Axogen", "Natera", "Freenome", "IQVIA", "Illumina", "Johnson & Johnson"}
+
+
+# Every category a posting fits; the title counts double so one stray word in the text doesn't tag it.
+def cats_of(title, text, company):
+    out = []
+    for k, rx in CATS.items():
+        if rx.search(title) or len(rx.findall(text or "")) >= 2:
+            out.append(k)
+    if company in HEALTH_COS and "health" not in out:
+        out.append("health")
+    return out
+
+
 # ── main ────────────────────────────────────────────────────────────────────
 def job_id(url):
     return hashlib.sha1(url.encode()).hexdigest()[:12]
@@ -306,6 +379,10 @@ def main():
     except Exception:
         old = {"jobs": []}
     prev = {j["id"]: j for j in old.get("jobs", [])}
+    try:
+        seen = json.load(open(SEEN))
+    except Exception:
+        seen = None              # first run: everything undated counts as old
     cutoff = iso_day(NOW - timedelta(days=FRESH_DAYS))
     today = iso_day(NOW)
 
@@ -313,24 +390,37 @@ def main():
     plan = ([("workday", b[0], lambda b=b: fetch_workday(*b)) for b in boards.get("workday", [])] +
             [("greenhouse", b[0], lambda b=b: fetch_greenhouse(*b)) for b in boards.get("greenhouse", [])] +
             [("ashby", b[0], lambda b=b: fetch_ashby(*b)) for b in boards.get("ashby", [])])
-    for kind, company, fn in plan:
-        try:
-            rows = fn()
-            raw += rows
-            sources.append({"company": company, "ok": True, "seen": len(rows)})
-            log("ok  %-28s %d" % (company, len(rows)))
-        except Exception as e:
-            sources.append({"company": company, "ok": False, "error": str(e)[:80]})
-            log("ERR %-28s %s" % (company, e))
+    retry = []
+    for rnd in (1, 2):
+        for kind, company, fn in (plan if rnd == 1 else retry):
+            try:
+                rows = fn()
+                raw += rows
+                sources.append({"company": company, "ok": True, "seen": len(rows)})
+                log("ok  %-28s %d" % (company, len(rows)))
+            except Exception as e:
+                if rnd == 1:
+                    retry.append((kind, company, fn))
+                    log("... %-28s retry later (%s)" % (company, e))
+                    continue
+                sources.append({"company": company, "ok": False, "error": str(e)[:80]})
+                log("ERR %-28s %s" % (company, e))
+        if rnd == 1 and retry:
+            time.sleep(90)
 
     # Keep fresh, US, plausible titles; carry over earlier scores.
-    found = {}
+    found, new_seen = {}, {}
     for r in raw:
         if not r.get("url") or not keep_title(r["title"]) or not is_us(r["location"], r.get("us")):
             continue
         r["id"] = job_id(r["url"])
         p = prev.get(r["id"], {})
-        r["firstSeen"] = p.get("firstSeen") or today
+        if seen is None:
+            seen_day = "2000-01-01"
+        else:
+            seen_day = seen.get(r["id"]) or today
+        r["firstSeen"] = p.get("firstSeen") or seen_day
+        new_seen[r["id"]] = r["firstSeen"] if seen is None or r["id"] in seen or p else today
         posted = r.get("posted") or p.get("posted") or ""
         if (posted or r["firstSeen"]) < cutoff:
             continue
@@ -345,7 +435,7 @@ def main():
             time.sleep(WD_DELAY)
             r["text"], r["timeType"] = workday_text(r)
         r["_text"] = r.get("text", "")
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("MODELS_TOKEN")
+    token = os.environ.get("MODELS_TOKEN")      # GitHub Models answers only "OK" since its shutdown; off unless set
     scored, calls, ai_ok = {}, 0, bool(token)
     for i in range(0, len(todo), AI_BATCH):
         if not ai_ok or calls >= MAX_AI_CALLS:
@@ -363,15 +453,17 @@ def main():
     for r in found.values():
         p = prev.get(r["id"], {})
         row = {k: r.get(k, "") for k in ("id", "company", "title", "location", "url", "posted", "firstSeen")}
-        if "score" in p and not (p.get("by") == "keywords" and r["id"] in scored):
+        if "score" in p and p.get("by") == "ai":
             row.update({k: p[k] for k in ("score", "why", "kind", "by", "years") if k in p})
         elif r["id"] in scored:
             row.update(scored[r["id"]], by="ai")
         else:
-            row.update(score=keyword_score(r, r.get("_text", "")), why="", by="keywords",
+            sc, why = keyword_score(r, r.get("_text", ""))
+            row.update(score=sc, why=why, by="keywords",
                        kind="internship" if TITLE_INTERN.search(r["title"]) or "intern" in str(r.get("timeType")).lower() else "full-time")
         if r.get("_text"):
             row["years"] = min_years(r["_text"])
+        row["cats"] = sorted(set(p.get("cats", [])) | set(cats_of(r["title"], r.get("_text") or r.get("text", ""), r["company"])))
         jobs.append(row)
 
     # Rows that vanished from this run but are still recent stay (a board can fail for a day).
@@ -383,6 +475,13 @@ def main():
 
     jobs.sort(key=lambda j: (-(j.get("score") or 0), j.get("posted") or j["firstSeen"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    # remember every id seen in the last 120 days, so undated postings are only "new" once
+    old_seen = seen or {}
+    for k, v in old_seen.items():
+        if k not in new_seen and v >= iso_day(NOW - timedelta(days=120)):
+            new_seen[k] = v
+    with open(SEEN, "w") as f:
+        json.dump(new_seen, f)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.isoformat(timespec="seconds"), "freshDays": FRESH_DAYS,
                    "scoring": "ai" if calls else "keywords", "sources": sources, "jobs": jobs},

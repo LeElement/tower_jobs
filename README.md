@@ -6,7 +6,8 @@ A job list for pharma, biotech and healthcare roles, refreshed every morning.
   last 14 days that fit `profile.md`, scores each new one once, and writes `data/jobs.json`.
 - `index.html` is the page. Every filter lives on the page; saved, applied and hidden jobs
   are kept in the browser.
-- `.github/workflows/scrape.yml` runs it daily at 11:15 UTC and publishes to GitHub Pages.
-  Press "Run workflow" on the Actions tab to run it now.
+- A Raspberry Pi runs `run.sh` every day at 8am (`tower-jobs.timer`) and pushes the results.
+  GitHub's servers can't do the scrape themselves: Workday, which hosts most big pharma
+  job boards, refuses them. `.github/workflows/scrape.yml` only publishes the page.
 
 To add a company, add its board to `boards.json`.
