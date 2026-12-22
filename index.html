@@ -192,21 +192,22 @@ function ago(d) {
   return n == null ? "" : n === 0 ? "today" : n === 1 ? "yesterday" : n + " days ago";
 }
 
-function passes(j, ignoreTab) {
+// skip: one filter to leave out, so a chip's count says what clicking it would show
+function passes(j, ignoreTab, skip) {
   const m = marks[j.id] || "new";
   if (!ignoreTab && m !== S.tab) return false;
   if (S.tab !== "new" && !ignoreTab) return true;  // his own lists show everything he put there
   const q = S.q.trim().toLowerCase();
   if (q && !(j.title + " " + j.company + " " + j.location).toLowerCase().includes(q)) return false;
   if (S.kind !== "all" && j.kind !== S.kind) return false;
-  if (S.cats.length && !(j.cats || []).some(c => S.cats.includes(c))) return false;
+  if (skip !== "cats" && S.cats.length && !(j.cats || []).some(c => S.cats.includes(c))) return false;
   const age = daysAgo(j.posted || j.firstSeen);
   if (age != null && age > S.days) return false;
   if ((j.score || 0) < FLOOR) return false;           // long shots never show
   if (j.years != null && j.years > S.yrs) return false;
   if (S.pay && j.payHigh && j.payHigh < S.pay) return false;
-  if (S.states.length && !j._st.some(x => S.states.includes(x))) return false;
-  if (S.hiddenCos.includes(j.company)) return false;
+  if (skip !== "states" && S.states.length && !j._st.some(x => S.states.includes(x))) return false;
+  if (skip !== "cos" && S.hiddenCos.includes(j.company)) return false;
   const words = S.hideWords.split(",").map(w => w.trim().toLowerCase()).filter(Boolean);
   if (words.some(w => j.title.toLowerCase().includes(w))) return false;
   return true;
@@ -247,6 +248,7 @@ function render() {
   rows.sort(S.sort === "new"
     ? (a, b) => (b.posted || b.firstSeen).localeCompare(a.posted || a.firstSeen) || b.score - a.score
     : (a, b) => (b.score || 0) - (a.score || 0) || (b.posted || b.firstSeen).localeCompare(a.posted || a.firstSeen));
+  chips();
   $("#count").textContent = rows.length + (rows.length === 1 ? " job" : " jobs");
   const empty = {new: "No matches.", saved: "Nothing saved.", applied: "Nothing yet.", hidden: "Nothing hidden."}[S.tab];
   $("#list").innerHTML = rows.length ? rows.map(card).join("") : `<p class="empty">${empty}</p>`;
@@ -260,12 +262,21 @@ function syncControls() {
   $("#yrs").value = String(S.yrs);
   $("#pay").value = String(S.pay);
   $("#hideWords").value = S.hideWords;
-  const catCount = {};
-  for (const j of DATA.jobs) if ((marks[j.id] || "new") === "new") (j.cats || []).forEach(c => catCount[c] = (catCount[c] || 0) + 1);
+}
+
+// The chips, with counts of what each would show given the other filters.
+function chips() {
+  const open = DATA.jobs.filter(j => (marks[j.id] || "new") === "new");
+  const catCount = {}, stCount = {}, coCount = {};
+  for (const j of open) {
+    if (passes(j, true, "cats")) (j.cats || []).forEach(c => catCount[c] = (catCount[c] || 0) + 1);
+    if (passes(j, true, "states")) j._st.forEach(s => stCount[s] = (stCount[s] || 0) + 1);
+    if (passes(j, true, "cos")) coCount[j.company] = (coCount[j.company] || 0) + 1;
+  }
+  S.states.forEach(s => stCount[s] = stCount[s] || 0);
+  S.hiddenCos.forEach(c => coCount[c] = coCount[c] || 0);
   $("#cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!S.cats.length}">All kinds</button>` +
     CATS.map(([k, label]) => `<button class="chip" data-cat="${k}" aria-pressed="${S.cats.includes(k)}">${label} ${catCount[k] || 0}</button>`).join("");
-  const stCount = {}, coCount = {};
-  for (const j of DATA.jobs) { j._st.forEach(s => stCount[s] = (stCount[s] || 0) + 1); coCount[j.company] = (coCount[j.company] || 0) + 1; }
   $("#states").innerHTML = Object.keys(stCount).sort((a, b) => a === "Remote" ? -1 : b === "Remote" ? 1 : (STATES[a] || a).localeCompare(STATES[b] || b))
     .map(s => `<button class="chip" data-st="${s}" aria-pressed="${S.states.includes(s)}">${s === "Remote" ? "Remote" : s} ${stCount[s]}</button>`).join("");
   $("#companies").innerHTML = Object.keys(coCount).sort()
