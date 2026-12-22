@@ -91,7 +91,9 @@ TITLE_OFF = re.compile(
     r"\bnurse\b|\brn\b|\blpn\b|physician|pharmacist|\bmd\b|software|developer|\bit\b|"
     r"cyber|security officer|legal|counsel|attorney|paralegal|recruit|human resources|\bhr\b|"
     r"payroll|driver|warehouse associate|customer service|call center|medical science liaison|"
-    r"field service|data engineer|machine learning|devops|cloud", re.I)
+    r"field service|data engineer|machine learning|devops|cloud|community affairs|public affairs|"
+    r"government affairs|communications|advocacy|global security|enterprise resilience|"
+    r"change management|comparative medicine|\btrainer\b|learning (and |& )?development", re.I)
 TITLE_INTERN = re.compile(r"\bintern(ship)?\b|\bco-?op\b|summer 20\d\d", re.I)
 
 US_STATES = ("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM "
