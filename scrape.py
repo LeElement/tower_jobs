@@ -14,6 +14,9 @@ SEEN = os.path.join(HERE, "data", "seen.json")   # id -> first day seen, for boa
 FRESH_DAYS = 14          # a posting older than this is not collected
 KEEP_DAYS = 21           # rows leave the file after this
 UA = {"User-Agent": "tower-jobs/1.0 (personal job search page)", "Accept": "application/json"}
+START = time.time()
+RETRY_BY = 100 * 60       # no second round for failed boards after 100 min
+DETAILS_BY = 140 * 60     # stop reading postings after 140 min; the rest wait a day
 WD_DELAY = 2.5           # seconds between Workday requests, to stay polite
 MAX_AI_CALLS = 60        # free tier is about 150 requests a day; leave room
 AI_BATCH = 6             # postings per AI request
@@ -27,10 +30,10 @@ def log(*a):
 
 
 # One GET or POST that returns JSON, with one polite retry on 429.
-def fetch_json(url, body=None, timeout=30):
+def fetch_json(url, body=None, timeout=30, patient=True):
     data = json.dumps(body).encode() if body is not None else None
     hdr = dict(UA, **({"Content-Type": "application/json"} if data else {}))
-    for wait in (20, 60, None):
+    for wait in ((20, 60, None) if patient else (None,)):
         try:
             req = request.Request(url, data=data, headers=hdr)
             with request.urlopen(req, timeout=timeout) as f:
@@ -215,7 +218,7 @@ def fetch_ashby(company, token):
 # Workday lists carry no description; read it for the rows worth scoring.
 def workday_text(row):
     try:
-        d = fetch_json(row["detail"])
+        d = fetch_json(row["detail"], patient=False)    # one try: a throttled board waits for tomorrow
         info = d.get("jobPostingInfo") or {}
         return plain(info.get("jobDescription")), str(info.get("timeType") or "")
     except Exception as e:
@@ -463,6 +466,10 @@ def main():
             [("ashby", b[0], lambda b=b: fetch_ashby(*b)) for b in boards.get("ashby", [])])
     retry = []
     for rnd in (1, 2):
+        if rnd == 2 and time.time() > START + RETRY_BY:
+            for kind, company, fn in retry:
+                sources.append({"company": company, "ok": False, "error": "no time to retry"})
+            break
         for kind, company, fn in (plan if rnd == 1 else retry):
             try:
                 rows = fn()
@@ -502,11 +509,22 @@ def main():
     # Score what has no score yet.
     # Grade what is new, or was graded under older rules (bump RULES when the rules change).
     todo = [r for r in found.values() if prev.get(r["id"], {}).get("v") != RULES]
+    todo.sort(key=lambda r: -keyword_score(r, "")[0])     # best titles get read first
+    strikes, read, skipped = {}, 0, 0
     for r in todo:
         if "detail" in r and "text" not in r:
-            time.sleep(WD_DELAY)
-            r["text"], r["timeType"] = workday_text(r)
+            host = r["detail"].split("/")[2]
+            if strikes.get(host, 0) >= 2 or time.time() > START + DETAILS_BY:
+                skipped += 1          # graded from the title today, read on a later run
+            else:
+                time.sleep(WD_DELAY)
+                r["text"], r["timeType"] = workday_text(r)
+                if r["text"]:
+                    read += 1
+                else:
+                    strikes[host] = strikes.get(host, 0) + 1
         r["_text"] = r.get("text", "")
+    log("details read:", read, "left for later:", skipped, "throttled:", sorted(h for h, n in strikes.items() if n >= 2))
     token = os.environ.get("MODELS_TOKEN")      # GitHub Models answers only "OK" since its shutdown; off unless set
     scored, calls, ai_ok = {}, 0, bool(token)
     for i in range(0, len(todo), AI_BATCH):
