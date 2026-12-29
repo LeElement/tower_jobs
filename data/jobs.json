@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:00:06+00:00",
+ "updated": "2026-12-29T13:00:07+00:00",
  "freshDays": 14,
  "scoring": "keywords",
  "sources": [
@@ -7,11 +7,6 @@
    "company": "Pfizer",
    "ok": true,
    "seen": 95
-  },
-  {
-   "company": "Amgen",
-   "ok": true,
-   "seen": 128
   },
   {
    "company": "Gilead",
@@ -31,22 +26,27 @@
   {
    "company": "Regeneron",
    "ok": true,
-   "seen": 81
+   "seen": 80
   },
   {
    "company": "Bristol Myers Squibb",
    "ok": true,
-   "seen": 104
+   "seen": 130
   },
   {
    "company": "Merck",
    "ok": true,
-   "seen": 108
+   "seen": 104
+  },
+  {
+   "company": "Novartis",
+   "ok": true,
+   "seen": 0
   },
   {
    "company": "GSK",
    "ok": true,
-   "seen": 93
+   "seen": 96
   },
   {
    "company": "AstraZeneca",
@@ -54,54 +54,69 @@
    "seen": 39
   },
   {
+   "company": "Genentech / Roche",
+   "ok": true,
+   "seen": 37
+  },
+  {
    "company": "Johnson & Johnson",
    "ok": true,
-   "seen": 96
+   "seen": 99
   },
   {
    "company": "Thermo Fisher",
    "ok": true,
-   "seen": 105
+   "seen": 113
   },
   {
    "company": "Danaher",
    "ok": true,
-   "seen": 87
+   "seen": 86
+  },
+  {
+   "company": "Illumina",
+   "ok": true,
+   "seen": 75
   },
   {
    "company": "Medtronic",
    "ok": true,
-   "seen": 97
+   "seen": 95
   },
   {
    "company": "Stryker",
    "ok": true,
-   "seen": 137
+   "seen": 136
   },
   {
    "company": "BD",
    "ok": true,
-   "seen": 144
+   "seen": 124
   },
   {
    "company": "Baxter",
    "ok": true,
-   "seen": 87
+   "seen": 80
+  },
+  {
+   "company": "Abbott",
+   "ok": true,
+   "seen": 154
   },
   {
    "company": "Zoetis",
    "ok": true,
-   "seen": 96
+   "seen": 97
   },
   {
    "company": "IQVIA",
    "ok": true,
-   "seen": 137
+   "seen": 136
   },
   {
    "company": "Takeda",
    "ok": true,
-   "seen": 80
+   "seen": 83
   },
   {
    "company": "CSL Behring",
@@ -121,22 +136,17 @@
   {
    "company": "Dexcom",
    "ok": true,
-   "seen": 122
+   "seen": 123
   },
   {
    "company": "Smith+Nephew",
    "ok": true,
-   "seen": 92
-  },
-  {
-   "company": "McKesson",
-   "ok": true,
-   "seen": 74
+   "seen": 94
   },
   {
    "company": "GE HealthCare",
    "ok": true,
-   "seen": 99
+   "seen": 100
   },
   {
    "company": "Agilent",
@@ -146,17 +156,17 @@
   {
    "company": "DuPont",
    "ok": true,
-   "seen": 86
+   "seen": 88
   },
   {
    "company": "Ecolab",
    "ok": true,
-   "seen": 82
+   "seen": 87
   },
   {
    "company": "Xylem",
    "ok": true,
-   "seen": 113
+   "seen": 112
   },
   {
    "company": "Ginkgo Bioworks",
@@ -171,7 +181,7 @@
   {
    "company": "Recursion",
    "ok": true,
-   "seen": 26
+   "seen": 25
   },
   {
    "company": "Generate Biomedicines",
@@ -181,7 +191,7 @@
   {
    "company": "Natera",
    "ok": true,
-   "seen": 206
+   "seen": 204
   },
   {
    "company": "Twist Bioscience",
@@ -221,7 +231,7 @@
   {
    "company": "Butterfly Network",
    "ok": true,
-   "seen": 16
+   "seen": 17
   },
   {
    "company": "Axogen",
@@ -241,7 +251,7 @@
   {
    "company": "BridgeBio",
    "ok": true,
-   "seen": 70
+   "seen": 71
   },
   {
    "company": "Resilience",
@@ -251,7 +261,7 @@
   {
    "company": "Verve Therapeutics",
    "ok": true,
-   "seen": 49
+   "seen": 48
   },
   {
    "company": "Prime Medicine",
@@ -269,29 +279,19 @@
    "seen": 11
   },
   {
-   "company": "Novartis",
-   "ok": false,
-   "error": "no time to retry"
+   "company": "Amgen",
+   "ok": true,
+   "seen": 126
   },
   {
    "company": "Sanofi",
-   "ok": false,
-   "error": "no time to retry"
+   "ok": true,
+   "seen": 48
   },
   {
-   "company": "Genentech / Roche",
-   "ok": false,
-   "error": "no time to retry"
-  },
-  {
-   "company": "Illumina",
-   "ok": false,
-   "error": "no time to retry"
-  },
-  {
-   "company": "Abbott",
-   "ok": false,
-   "error": "no time to retry"
+   "company": "McKesson",
+   "ok": true,
+   "seen": 20
   }
  ],
  "jobs": [
@@ -305,7 +305,7 @@
    "firstSeen": "2026-12-24",
    "score": 84,
    "why": "Process / bioprocess work, your main field; asks for a ChemE / bioengineering degree.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for mass and energy balances, which is on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©",
+   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for mass and energy balances, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "internship",
    "by": "keywords",
    "years": null,
@@ -352,7 +352,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$82kÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ124k",
+   "pay": "$82kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ124k",
    "payHigh": 123700,
    "cats": [
     "process",
@@ -392,36 +392,14 @@
    "firstSeen": "2000-01-01",
    "score": 75,
    "why": "Process / bioprocess work, your main field; hands-on manufacturing role; part-time or shift work.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "internship",
    "by": "keywords",
    "years": 1,
-   "pay": "$24ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
+   "pay": "$24ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
    "payHigh": 93600,
    "cats": [
     "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "11a28d384640",
-   "company": "GSK",
-   "title": "Associate Scientist Downstream Process Development, Biopharm Drug Substance Development",
-   "location": "USA - Pennsylvania - King of Prussia",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---King-of-Prussia/Associate-Scientist-Downstream-Process-Development--Biopharm-Drug-Substance-Development_453571",
-   "posted": "2026-12-20",
-   "firstSeen": "2026-12-21",
-   "score": 75,
-   "why": "Process / bioprocess work, your main field; entry-level lab role.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for the engineering degree you're finishing",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process",
-    "rnd"
    ],
    "v": 4
   },
@@ -460,7 +438,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$24â45/hr",
+   "pay": "$24Ã¢ÂÂ45/hr",
    "payHigh": 93600,
    "cats": [
     "process",
@@ -482,7 +460,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
-   "pay": "$64kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ94k",
+   "pay": "$64kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ94k",
    "payHigh": 94400,
    "cats": [
     "process",
@@ -699,32 +677,10 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
-   "pay": "$40ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ49/hr",
+   "pay": "$40ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ49/hr",
    "payHigh": 100942,
    "cats": [
     "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "9b0f1e2d4994",
-   "company": "Stryker",
-   "title": "Process Engineer",
-   "location": "Fort Lauderdale, Florida",
-   "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Fort-Lauderdale-Florida/Process-Engineer_R579459",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 65,
-   "why": "Process / bioprocess work, your main field.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 0,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process",
-    "health"
    ],
    "v": 4
   },
@@ -742,7 +698,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$68kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ103k",
+   "pay": "$68kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ103k",
    "payHigh": 102600,
    "cats": [
     "quality",
@@ -794,45 +750,40 @@
    "v": 4
   },
   {
-   "id": "a57885715154",
-   "company": "Amgen",
-   "title": "Process Engineer - Upstream Engineer",
-   "location": "US - North Carolina - Holly Springs",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---North-Carolina---Holly-Springs/Process-Engineer----CIP--SIP--Autoclave_R-248672",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 64,
-   "why": "Process / bioprocess work, your main field; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©; asks for 2 years.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
-   "kind": "full-time",
+   "id": "ee3aed7d4a41",
+   "company": "Agilent",
+   "title": "Manufacturing Engineer",
+   "location": "US-CA-Folsom",
+   "url": "https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-CA-Folsom/Manufacturing-Engineer_4041208",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 65,
+   "why": "Process / bioprocess work, your main field.",
+   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
    "by": "keywords",
-   "years": 2,
+   "kind": "full-time",
+   "cats": [
+    "process"
+   ]
+  },
+  {
+   "id": "5d778d41c08b",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Downstream Process Development Intern",
+   "location": "Lexington, MA",
+   "url": "https://takeda.wd502.myworkdayjobs.com/en-US/External/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Downstream-Process-Development-Intern_R0193833",
+   "posted": "2026-12-16",
+   "firstSeen": "2000-01-01",
+   "score": 62,
+   "why": "Process / bioprocess work, your main field.",
+   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
+   "kind": "internship",
+   "by": "keywords",
+   "years": null,
    "pay": "",
    "payHigh": 0,
    "cats": [
     "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "caf9e1021ba1",
-   "company": "Insulet",
-   "title": "Manufacturing Engineer (Onsite - Acton)",
-   "location": "US - Massachusetts",
-   "url": "https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/US---Massachusetts/Manufacturing-Engineer--Onsite---Acton-_REQ-2026-19652",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 63,
-   "why": "Process / bioprocess work, your main field; asks for 2 years.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process",
-    "health"
    ],
    "v": 4
   },
@@ -850,27 +801,6 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "5d778d41c08b",
-   "company": "Takeda",
-   "title": "2027 Summer Internship Program: Downstream Process Development Intern",
-   "location": "Lexington, MA",
-   "url": "https://takeda.wd502.myworkdayjobs.com/en-US/External/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Downstream-Process-Development-Intern_R0193833",
-   "posted": "2026-12-16",
-   "firstSeen": "2000-01-01",
-   "score": 62,
-   "why": "Process / bioprocess work, your main field.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
    "pay": "",
    "payHigh": 0,
    "cats": [
@@ -899,60 +829,6 @@
     "rnd"
    ],
    "v": 4
-  },
-  {
-   "id": "ea30ebb3600c",
-   "company": "AstraZeneca",
-   "title": "MS&T Process Scientist",
-   "location": "US - Frederick - MD",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Frederick---MD/MS-T-Process-Scientist_R-267186",
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-26",
-   "score": 62,
-   "why": "Process / bioprocess work, your main field.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "process",
-    "rnd"
-   ]
-  },
-  {
-   "id": "f62270ea10af",
-   "company": "Pfizer",
-   "title": "Scientist, Cell Culture",
-   "location": "United States - New York - Pearl River",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Scientist--Cell-Culture_4969543-1",
-   "posted": "2026-12-28",
-   "firstSeen": "2026-12-28",
-   "score": 62,
-   "why": "Process / bioprocess work, your main field.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "process",
-    "rnd"
-   ]
-  },
-  {
-   "id": "3d94df54c101",
-   "company": "Johnson & Johnson",
-   "title": "GTO Manufacturing Engineering Co-op, Summer 2027",
-   "location": "Cornelia, Georgia, United States of America",
-   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371",
-   "posted": "2026-12-28",
-   "firstSeen": "2026-12-28",
-   "score": 62,
-   "why": "Process / bioprocess work, your main field.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
-   "by": "keywords",
-   "kind": "internship",
-   "cats": [
-    "process",
-    "health"
-   ]
   },
   {
    "id": "a0f8a080c8a4",
@@ -990,33 +866,11 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$22ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ36/hr",
+   "pay": "$22ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ36/hr",
    "payHigh": 75524,
    "cats": [
     "health",
     "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "0315889898af",
-   "company": "Ecolab",
-   "title": "Operation & Maintenance Engineer (System Owner)",
-   "location": "USA - Arizona - Phoenix",
-   "url": "https://ecolab.wd1.myworkdayjobs.com/en-US/Ecolab_External/job/USA---Arizona---Phoenix/Operation---Maintenance-Engineer--System-Owner-_R00312652",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 56,
-   "why": "Asks for a ChemE / bioengineering degree; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for mass and energy balances, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "water",
-    "health"
    ],
    "v": 4
   },
@@ -1030,7 +884,7 @@
    "firstSeen": "2026-12-21",
    "score": 56,
    "why": "Entry-level lab role; asks for a ChemE / bioengineering degree.",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control. Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control. Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
@@ -1055,7 +909,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
-   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70137,
    "cats": [
     "process",
@@ -1093,12 +947,12 @@
    "posted": "2026-12-21",
    "firstSeen": "2000-01-01",
    "score": 56,
-   "why": "Asks for a ChemE / bioengineering degree; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water. Asks for mass and energy balances, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+   "why": "Asks for a ChemE / bioengineering degree; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water. Asks for mass and energy balances, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ120k",
+   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ120k",
    "payHigh": 120000,
    "cats": [
     "water",
@@ -1120,7 +974,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$28ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70137,
    "cats": [
     "process",
@@ -1142,7 +996,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70137,
    "cats": [
     "process",
@@ -1164,7 +1018,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$28ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70137,
    "cats": [
     "process",
@@ -1186,7 +1040,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70137,
    "cats": [
     "process",
@@ -1208,7 +1062,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
-   "pay": "$28ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$28ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70137,
    "cats": [
     "process",
@@ -1316,53 +1170,11 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$70kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ111k",
+   "pay": "$70kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ111k",
    "payHigh": 110900,
    "cats": [
     "quality",
     "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "f0f03eb497dc",
-   "company": "Sanofi",
-   "title": "Production Technician",
-   "location": "Swiftwater, PA",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/Production-Technician_R2872194",
-   "posted": "2026-12-18",
-   "firstSeen": "2000-01-01",
-   "score": 49,
-   "why": "Hands-on manufacturing role.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "$20ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
-   "payHigh": 56347,
-   "cats": [
-    "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "738e1ebe5aa3",
-   "company": "Thermo Fisher",
-   "title": "Manufacturing Technician Days (8hrs)",
-   "location": "Charlotte, North Carolina, USA",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Charlotte-North-Carolina-USA/Manufacturing-Technician-Days--8hrs-_R-01379797-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 49,
-   "why": "Hands-on manufacturing role.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process"
    ],
    "v": 4
   },
@@ -1380,7 +1192,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$21ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ33/hr",
+   "pay": "$21ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ33/hr",
    "payHigh": 67870,
    "cats": [
     "process"
@@ -1456,7 +1268,7 @@
    "title": "Material Science & Technology (MSAT) Scientist",
    "location": "US-DE-Newport",
    "url": "https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-DE-Newport/Material-Science---Technology--MSAT--Scientist_4040159",
-   "posted": "2026-12-21",
+   "posted": "2026-12-28",
    "firstSeen": "2000-01-01",
    "score": 47,
    "why": "Process / bioprocess work, your main field; asks for a ChemE / bioengineering degree; asks for 4+ years.",
@@ -1473,6 +1285,23 @@
    "v": 4
   },
   {
+   "id": "4c52bc01ddef",
+   "company": "Sanofi",
+   "title": "Production Technician",
+   "location": "Swiftwater, PA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/Production-Technician_R2882743",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-29",
+   "score": 46,
+   "why": "Hands-on manufacturing role.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": [
+    "process"
+   ]
+  },
+  {
    "id": "f4a77403b944",
    "company": "Bristol Myers Squibb",
    "title": "Manufacturing Associate, Liso-cel CAR-T, Manufacturing Operations",
@@ -1486,13 +1315,31 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
-   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$28ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70137,
    "cats": [
     "process",
     "rnd"
    ],
    "v": 4
+  },
+  {
+   "id": "28d9ff3b4b9d",
+   "company": "Baxter",
+   "title": "Production Technician I, Packing (7:00am-7:00pm)",
+   "location": "Marion, North Carolina",
+   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Production-Technician-I--Packing--7-00am-7-00pm-_JR-212644-2",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 46,
+   "why": "Hands-on manufacturing role.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": [
+    "process",
+    "health"
+   ]
   },
   {
    "id": "f4ab3107acac",
@@ -1550,7 +1397,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ30/hr",
+   "pay": "$21ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ30/hr",
    "payHigh": 62400,
    "cats": [
     "rnd",
@@ -1659,7 +1506,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ95k",
+   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ95k",
    "payHigh": 95000,
    "cats": [
     "water"
@@ -1676,11 +1523,11 @@
    "firstSeen": "2026-12-21",
    "score": 43,
    "why": "Business role; process / bioprocess work, your main field; asks for a ChemE / bioengineering degree.",
-   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for kinetics, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus. Asks for kinetics, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$20ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
+   "pay": "$20ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
    "payHigh": 66560,
    "cats": [
     "rnd"
@@ -1731,26 +1578,21 @@
    "v": 4
   },
   {
-   "id": "688633f09c31",
-   "company": "Baxter",
-   "title": "Manufacturing Production Technician / Orbiter (3rd Shift, Thurs-Sun)",
-   "location": "Skaneateles, NY",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Skaneateles-NY/Manufacturing-Production-Technician---Orbiter--3rd-Shift--Thurs-Sun-_JR-215053",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 41,
-   "why": "Part-time or shift work; hands-on manufacturing role.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
+   "id": "b113f695d4f9",
+   "company": "Sanofi",
+   "title": "Utilities Engineer",
+   "location": "Swiftwater, PA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/Utilities-Engineer_R2870490-1",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-29",
+   "score": 42,
+   "why": "Matches your water-plant internship.",
+   "fit": "Your SCADA and pump-control work at Georgetown Water",
    "by": "keywords",
-   "years": 1,
-   "pay": "",
-   "payHigh": 0,
+   "kind": "full-time",
    "cats": [
-    "process",
-    "health"
-   ],
-   "v": 4
+    "water"
+   ]
   },
   {
    "id": "892f114b7e8c",
@@ -1775,27 +1617,6 @@
    "v": 4
   },
   {
-   "id": "d4325985451b",
-   "company": "Agilent",
-   "title": "Production Chemist",
-   "location": "US-DE-Newport",
-   "url": "https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-DE-Newport/Production-Chemist_4041079",
-   "posted": "2026-12-15",
-   "firstSeen": "2000-01-01",
-   "score": 40,
-   "why": "Asks for a ChemE / bioengineering degree.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water. Asks for the engineering degree you're finishing",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process"
-   ],
-   "v": 4
-  },
-  {
    "id": "0206c758f610",
    "company": "Xylem",
    "title": "Supplier Quality Process Engineer",
@@ -1809,13 +1630,35 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 3,
-   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ100k",
+   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ100k",
    "payHigh": 100000,
    "cats": [
     "process",
     "quality"
    ],
    "v": 4
+  },
+  {
+   "id": "f62270ea10af",
+   "company": "Pfizer",
+   "title": "Scientist, Cell Culture",
+   "location": "United States - New York - Pearl River",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Scientist--Cell-Culture_4969543-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "score": 40,
+   "why": "Asks for 4+ years; process / bioprocess work, your main field.",
+   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 4,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "process",
+    "rnd"
+   ]
   },
   {
    "id": "a96df1087993",
@@ -1836,21 +1679,21 @@
    ]
   },
   {
-   "id": "97006a5f1b71",
-   "company": "Genentech / Roche",
-   "title": "Laboratory Workflow & Automation Consultant",
-   "location": "3 Locations",
-   "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/United-States-of-America/Laboratory-Workflow---Automation-Consultant_202612-131641",
-   "posted": "2026-12-18",
-   "firstSeen": "2026-12-24",
-   "score": 38,
-   "why": "Matches your water-plant internship.",
-   "fit": "Your SCADA and pump-control work at Georgetown Water",
+   "id": "52314bb22a9b",
+   "company": "Dexcom",
+   "title": "Facilities Engineer",
+   "location": "Mesa, Arizona",
+   "url": "https://dexcom.wd1.myworkdayjobs.com/en-US/Dexcom/job/Mesa-Arizona/Facilities-Engineer_JR122161",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 40,
+   "why": "",
+   "fit": "Your biochemical engineering degree (May 2027)",
    "by": "keywords",
    "kind": "full-time",
    "cats": [
-    "rnd",
-    "water"
+    "water",
+    "health"
    ]
   },
   {
@@ -1893,6 +1736,27 @@
    "v": 4
   },
   {
+   "id": "7534519dec2a",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Manufacturing Training and Development Intern",
+   "location": "Brooklyn Park, MN",
+   "url": "https://takeda.wd502.myworkdayjobs.com/en-US/External/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Training-and-Development-Intern_R0193706",
+   "posted": "2026-12-21",
+   "firstSeen": "2000-01-01",
+   "score": 38,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "kind": "internship",
+   "by": "keywords",
+   "years": null,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "process"
+   ],
+   "v": 4
+  },
+  {
    "id": "0e8e182454dd",
    "company": "Amgen",
    "title": "Engineer I",
@@ -1911,27 +1775,6 @@
    "cats": [
     "process",
     "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "7534519dec2a",
-   "company": "Takeda",
-   "title": "2027 Summer Internship Program: Manufacturing Training and Development Intern",
-   "location": "Brooklyn Park, MN",
-   "url": "https://takeda.wd502.myworkdayjobs.com/en-US/External/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Training-and-Development-Intern_R0193706",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 38,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process"
    ],
    "v": 4
   },
@@ -1978,6 +1821,61 @@
    "v": 4
   },
   {
+   "id": "a764eb352ea1",
+   "company": "Thermo Fisher",
+   "title": "FSP - Scientist- HPLC , Small Molecule",
+   "location": "Collegeville, Pennsylvania, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Collegeville-Pennsylvania-USA/FSP---Scientist--HPLC---Small-Molecule_R-01380355",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 38,
+   "why": "",
+   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 1,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "rnd"
+   ]
+  },
+  {
+   "id": "21732622adbf",
+   "company": "Danaher",
+   "title": "Production Associate - 3rd Shift (Cortland, NY)",
+   "location": "Cortland, New York, United States",
+   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Cortland-New-York-United-States/Production-Associate---3rd-Shift_R1315695-1",
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29",
+   "score": 38,
+   "why": "Part-time or shift work; hands-on manufacturing role.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": [
+    "process"
+   ]
+  },
+  {
+   "id": "1768c0514e5f",
+   "company": "Danaher",
+   "title": "Production Associate - 2nd Shift (Cortland, NY)",
+   "location": "Cortland, New York, United States",
+   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Cortland-New-York-United-States/Production-Associate---2nd-Shift--Cortland--NY-_R1323314-1",
+   "posted": "2026-12-29",
+   "firstSeen": "2000-01-01",
+   "score": 38,
+   "why": "Part-time or shift work; hands-on manufacturing role.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": [
+    "process"
+   ]
+  },
+  {
    "id": "077a6213c9a1",
    "company": "Takeda",
    "title": "2027 Summer Internship Program: Manufacturing Science AI/ML Intern",
@@ -1997,6 +1895,28 @@
     "process"
    ],
    "v": 4
+  },
+  {
+   "id": "3d94df54c101",
+   "company": "Johnson & Johnson",
+   "title": "GTO Manufacturing Engineering Co-op, Summer 2027",
+   "location": "Cornelia, Georgia, United States of America",
+   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "score": 37,
+   "why": "Asks for 18+ years; process / bioprocess work, your main field.",
+   "fit": "Your process design projects (cotton-stalk biorefinery, biochar capstone) in Aspen Plus",
+   "by": "keywords",
+   "kind": "internship",
+   "years": 18,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "process",
+    "health"
+   ]
   },
   {
    "id": "bfb64df5667e",
@@ -2028,8 +1948,8 @@
    "posted": "2026-12-18",
    "firstSeen": "2000-01-01",
    "score": 36,
-   "why": "Asks for 2 years; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for MATLAB, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+   "why": "Asks for 2 years; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Asks for MATLAB, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
@@ -2055,7 +1975,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$24ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
+   "pay": "$24ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
    "payHigh": 93600,
    "cats": [
     "rnd"
@@ -2076,7 +1996,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": 0,
-   "pay": "$22ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
+   "pay": "$22ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
    "payHigh": 66560,
    "cats": [],
    "v": 4
@@ -2095,10 +2015,31 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
-   "pay": "$60kÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ83k",
+   "pay": "$60kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ83k",
    "payHigh": 83300,
    "cats": [
     "rnd",
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "4b5dc5097954",
+   "company": "Abbott",
+   "title": "Clinical Associate",
+   "location": "United States - Florida - Vero Beach",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Florida---Vero-Beach/Clinical-Associate_31154536-1",
+   "posted": "2026-12-16",
+   "firstSeen": "2000-01-01",
+   "score": 35,
+   "why": "",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": null,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
     "health"
    ],
    "v": 4
@@ -2147,27 +2088,6 @@
    "v": 4
   },
   {
-   "id": "4b5dc5097954",
-   "company": "Abbott",
-   "title": "Clinical Associate",
-   "location": "United States - Florida - Vero Beach",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Florida---Vero-Beach/Clinical-Associate_31154536-1",
-   "posted": "2026-12-16",
-   "firstSeen": "2000-01-01",
-   "score": 35,
-   "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
    "id": "3f599867784e",
    "company": "Cardinal Health",
    "title": "Operations Internship (Summer 2027)",
@@ -2189,6 +2109,27 @@
    "v": 4
   },
   {
+   "id": "3c1f7c6fd70d",
+   "company": "McKesson",
+   "title": "Associate Biomed Technician",
+   "location": "USA, FL, Jacksonville",
+   "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-FL-Jacksonville/Associate-Biomed-Technician_JR0159150",
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-28",
+   "score": 35,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null,
+   "pay": "$19–32/hr",
+   "payHigh": 66456,
+   "v": 4,
+   "cats": [
+    "health"
+   ]
+  },
+  {
    "id": "258288eec287",
    "company": "Vertex",
    "title": "Summer 2027 Intern, Clinical Monitoring",
@@ -2202,7 +2143,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
+   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
    "payHigh": 56160,
    "cats": [
     "health"
@@ -2309,7 +2250,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$25ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$25ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70720,
    "cats": [
     "health"
@@ -2424,91 +2365,68 @@
    "v": 4
   },
   {
-   "id": "d65cb5045774",
-   "company": "Abbott",
-   "title": "Clinical Associate",
-   "location": "United States - Oregon - Portland",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Oregon---Portland/Clinical-Associate_31150984-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
+   "id": "11f05740d433",
+   "company": "Johnson & Johnson",
+   "title": "Athens Manufacturing, Summer 2027 Co-Op",
+   "location": "Athens, Georgia, United States of America",
+   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
    "score": 35,
    "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
    "by": "keywords",
+   "kind": "internship",
    "years": null,
    "pay": "",
    "payHigh": 0,
+   "v": 4,
    "cats": [
+    "process",
     "health"
-   ],
-   "v": 4
+   ]
   },
   {
-   "id": "bff01354d3de",
-   "company": "Amgen",
-   "title": "Engineer - Physical Methods",
-   "location": "US - California - Thousand Oaks",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Engineer---Physical-Methods_R-257683-1",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 33,
-   "why": "Asks for 2 years.",
+   "id": "b983a03a382b",
+   "company": "Thermo Fisher",
+   "title": "Engineering Co-Op",
+   "location": "Allentown, Pennsylvania, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Engineering-Co-Op_R-01372098",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 35,
+   "why": "",
    "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
    "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process",
-    "quality"
-   ],
-   "v": 4
+   "kind": "internship",
+   "years": null,
+   "pay": "$21–22/hr",
+   "payHigh": 45760,
+   "v": 4,
+   "cats": []
   },
   {
-   "id": "94f5e78e70db",
-   "company": "Cardinal Health",
-   "title": "Technician I, Nuclear Manufacturing",
-   "location": "CA-Van Nuys PET",
-   "url": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/CA-Van-Nuys-PET/Technician-I--Nuclear-Manufacturing_20192304",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 33,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
+   "id": "e605d5bfffdc",
+   "company": "Thermo Fisher",
+   "title": "QC Scientist I – Environmental Monitoring (Night Shift)",
+   "location": "Greenville, North Carolina, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Greenville-North-Carolina-USA/QC-Scientist-I---Environmental-Monitoring_R-01369786",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 35,
+   "why": "Part-time or shift work; entry-level lab role.",
+   "fit": "Your DO and pH sampling for state regulatory compliance",
    "by": "keywords",
-   "years": 0,
+   "kind": "full-time",
+   "years": 1,
    "pay": "",
    "payHigh": 0,
-   "cats": [
-    "process",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "72a308d7a387",
-   "company": "Cardinal Health",
-   "title": "Laboratory Technician",
-   "location": "CO-Denver PET",
-   "url": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/CO-Denver-PET/Laboratory-Technician_20192393",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 33,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 0,
-   "pay": "",
-   "payHigh": 0,
+   "v": 4,
    "cats": [
     "rnd",
-    "health"
-   ],
-   "v": 4
+    "water",
+    "quality"
+   ]
   },
   {
    "id": "abdd6c34dd80",
@@ -2524,7 +2442,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$24ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
+   "pay": "$24ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
    "payHigh": 93600,
    "cats": [
     "rnd",
@@ -2546,32 +2464,10 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
-   "pay": "$69kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ104k",
+   "pay": "$69kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ104k",
    "payHigh": 104200,
    "cats": [
     "water",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "f5157e3ff6c9",
-   "company": "Amgen",
-   "title": "Engineer",
-   "location": "US - California - Thousand Oaks",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Engineer_R-263430",
-   "posted": "2026-12-17",
-   "firstSeen": "2000-01-01",
-   "score": 33,
-   "why": "Asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process",
     "health"
    ],
    "v": 4
@@ -2599,6 +2495,28 @@
    "v": 4
   },
   {
+   "id": "f5157e3ff6c9",
+   "company": "Amgen",
+   "title": "Engineer",
+   "location": "US - California - Thousand Oaks",
+   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Engineer_R-263430",
+   "posted": "2026-12-17",
+   "firstSeen": "2000-01-01",
+   "score": 33,
+   "why": "Asks for 2 years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 2,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "process",
+    "health"
+   ],
+   "v": 4
+  },
+  {
    "id": "1f15ca8c7a20",
    "company": "Baxter",
    "title": "Plant Facility & Utilities Maintenance Technician (Night Shift)",
@@ -2612,7 +2530,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$53kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ73k",
+   "pay": "$53kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ73k",
    "payHigh": 72600,
    "cats": [
     "water",
@@ -2676,33 +2594,11 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$17ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
+   "pay": "$17ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
    "payHigh": 55328,
    "cats": [
     "rnd",
     "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "cb09b806ca1e",
-   "company": "Johnson & Johnson",
-   "title": "Experienced Materials Engineer, Orthopeadics (Grecia, Alajuela, Costa Rica)",
-   "location": "2 Locations",
-   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Grecia-Costa-Rica/Experienced-Engineer--Manufacturing-Engineering--Orthopeadics--Grecia--Alajuela--Costa-Rica-_R-117611",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 33,
-   "why": "Asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process",
-    "health"
    ],
    "v": 4
   },
@@ -2717,16 +2613,16 @@
    "score": 33,
    "why": "",
    "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
    "kind": "full-time",
+   "by": "keywords",
    "years": null,
    "pay": "",
    "payHigh": 0,
-   "v": 4,
    "cats": [
     "quality",
     "water"
-   ]
+   ],
+   "v": 4
   },
   {
    "id": "34ce7fc65c9c",
@@ -2742,7 +2638,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": 1,
-   "pay": "$35ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
+   "pay": "$35ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
    "payHigh": 85696,
    "cats": [
     "process",
@@ -2764,7 +2660,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
-   "pay": "$25ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
+   "pay": "$25ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ45/hr",
    "payHigh": 94203,
    "cats": [
     "water"
@@ -2772,64 +2668,23 @@
    "v": 4
   },
   {
-   "id": "ccea94b9c0a7",
-   "company": "Stryker",
-   "title": "Service Associate - Austin, TX",
-   "location": "Austin, Texas",
-   "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Austin-Texas/Service-Associate---Austin--TX_R579746",
-   "posted": "2026-12-14",
+   "id": "21a6d5fa5445",
+   "company": "Abbott",
+   "title": "Fleet Operations Associate I",
+   "location": "United States > Madison : 650 Forward Dr",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Fleet-Operations-Associate-I_31169478-2",
+   "posted": "2026-12-15",
    "firstSeen": "2000-01-01",
    "score": 30,
    "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
    "kind": "full-time",
    "by": "keywords",
-   "years": null,
-   "pay": "$23ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ31/hr",
-   "payHigh": 63772,
+   "years": 1,
+   "pay": "$15ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ30/hr",
+   "payHigh": 61672,
    "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "6837674d0753",
-   "company": "Stryker",
-   "title": "Service Associate - Raleigh, NC",
-   "location": "2 Locations",
-   "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/North-Carolina-Raleigh-Durham-Surrounding-Virtual-Address/Service-Associate---Raleigh--NC_R579041",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 30,
-   "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "$14ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ19/hr",
-   "payHigh": 39561,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "db8f3964db2f",
-   "company": "Xylem",
-   "title": "Regulatory Compliance Engineer",
-   "location": "2 Locations",
-   "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Morrisville-North-Carolina-Office/Senior-Regulatory-Compliance-Engineer_R46873",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 30,
-   "why": "Asks for 2 years.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
+    "health",
     "quality"
    ],
    "v": 4
@@ -2857,28 +2712,6 @@
    "v": 4
   },
   {
-   "id": "21a6d5fa5445",
-   "company": "Abbott",
-   "title": "Fleet Operations Associate I",
-   "location": "United States > Madison : 650 Forward Dr",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Fleet-Operations-Associate-I_31169478-2",
-   "posted": "2026-12-15",
-   "firstSeen": "2000-01-01",
-   "score": 30,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 1,
-   "pay": "$15ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ30/hr",
-   "payHigh": 61672,
-   "cats": [
-    "health",
-    "quality"
-   ],
-   "v": 4
-  },
-  {
    "id": "442cd9711625",
    "company": "Bristol Myers Squibb",
    "title": "Immunology Discovery Biology, Fall Co-op",
@@ -2892,7 +2725,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ37/hr",
+   "pay": "$21ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ37/hr",
    "payHigh": 76960,
    "cats": [
     "rnd"
@@ -2934,7 +2767,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 1,
-   "pay": "$23ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ36/hr",
+   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ36/hr",
    "payHigh": 75878,
    "cats": [
     "process"
@@ -2984,6 +2817,28 @@
    "v": 4
   },
   {
+   "id": "017f5bfd3c15",
+   "company": "Abbott",
+   "title": "Associate Histo Technologist",
+   "location": "United States > Redwood City : 501 Galveston Dr",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Redwood-City--501-Galveston-Dr/Associate-Histo-Technologist_31168991-2",
+   "posted": "2026-12-18",
+   "firstSeen": "2000-01-01",
+   "score": 30,
+   "why": "",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 1,
+   "pay": "$25ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "payHigh": 104000,
+   "cats": [
+    "health",
+    "rnd"
+   ],
+   "v": 4
+  },
+  {
    "id": "151c58655d4c",
    "company": "Cardinal Health",
    "title": "Process Inspector",
@@ -3006,28 +2861,6 @@
    "v": 4
   },
   {
-   "id": "017f5bfd3c15",
-   "company": "Abbott",
-   "title": "Associate Histo Technologist",
-   "location": "United States > Redwood City : 501 Galveston Dr",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Redwood-City--501-Galveston-Dr/Associate-Histo-Technologist_31168991-2",
-   "posted": "2026-12-18",
-   "firstSeen": "2000-01-01",
-   "score": 30,
-   "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 1,
-   "pay": "$25ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
-   "payHigh": 104000,
-   "cats": [
-    "health",
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
    "id": "3fc0aed23d49",
    "company": "Vertex",
    "title": "Summer 2027 Intern, Tax Department",
@@ -3041,7 +2874,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
+   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
    "payHigh": 56160,
    "cats": [
     "quality"
@@ -3062,7 +2895,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
    "payHigh": 104000,
    "cats": [
     "rnd"
@@ -3083,7 +2916,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
    "payHigh": 104000,
    "cats": [
     "rnd"
@@ -3104,7 +2937,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$33ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "pay": "$33ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
    "payHigh": 104000,
    "cats": [
     "health"
@@ -3125,7 +2958,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
+   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
    "payHigh": 56160,
    "cats": [
     "health"
@@ -3146,7 +2979,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
    "payHigh": 104000,
    "cats": [
     "rnd"
@@ -3167,7 +3000,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
    "payHigh": 104000,
    "cats": [
     "rnd"
@@ -3237,27 +3070,6 @@
    "v": 4
   },
   {
-   "id": "049bd736e7e4",
-   "company": "Medtronic",
-   "title": "Associate Clinical Specialist",
-   "location": "San Juan, Puerto Rico, United States of America",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/San-Juan-Puerto-Rico-United-States-of-America/Associate-Clinical-Specialist_R81905-1",
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "score": 30,
-   "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
-   "kind": "full-time",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "v": 4,
-   "cats": [
-    "health"
-   ]
-  },
-  {
    "id": "e4ec5cd44d34",
    "company": "BD",
    "title": "Captain, Flight Operations",
@@ -3289,16 +3101,16 @@
    "score": 30,
    "why": "",
    "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
    "kind": "full-time",
+   "by": "keywords",
    "years": null,
-   "pay": "$22–30/hr",
+   "pay": "$22â30/hr",
    "payHigh": 61588,
-   "v": 4,
    "cats": [
     "health",
     "quality"
-   ]
+   ],
+   "v": 4
   },
   {
    "id": "9b79a1c896df",
@@ -3343,27 +3155,6 @@
    "v": 4
   },
   {
-   "id": "86ace652bd08",
-   "company": "AstraZeneca",
-   "title": "Summer 2027 Device / Packaging Lab Intern",
-   "location": "US - Durham - NC",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Durham---NC/Summer-2027-Device---Packaging-Lab-Intern_R-267255",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-26",
-   "score": 30,
-   "why": "",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
    "id": "b10039771776",
    "company": "Zoetis",
    "title": "Diagnostics Technical Specialist",
@@ -3377,7 +3168,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$69kÃÂÃÂ¢ÃÂÃÂÃÂÃÂ100k",
+   "pay": "$69kÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ100k",
    "payHigh": 100000,
    "cats": [
     "health"
@@ -3446,27 +3237,6 @@
    "v": 4
   },
   {
-   "id": "3863523e4153",
-   "company": "GE HealthCare",
-   "title": "Clinical Education Specialist MI-CT Iberia",
-   "location": "7 Locations",
-   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Madrid/Clinical-Education-Specialist-MI-CT-Iberia_R4051473-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-22",
-   "score": 30,
-   "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
    "id": "db41666897d1",
    "company": "Takeda",
    "title": "Plasma Center Technician / Medical Screener",
@@ -3488,6 +3258,94 @@
    "v": 4
   },
   {
+   "id": "22247fc093a7",
+   "company": "GE HealthCare",
+   "title": "Biomedical Equipment Technician Apprentice",
+   "location": "Remote",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051047-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 30,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "health",
+    "quality"
+   ]
+  },
+  {
+   "id": "72e2e3f85ff0",
+   "company": "GE HealthCare",
+   "title": "Biomedical Equipment Technician Apprentice",
+   "location": "Remote",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051045-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 30,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "health",
+    "quality"
+   ]
+  },
+  {
+   "id": "8ce4f9e4d804",
+   "company": "GE HealthCare",
+   "title": "Biomedical Equipment Technician Apprentice",
+   "location": "Remote",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051030-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 30,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "health",
+    "quality"
+   ]
+  },
+  {
+   "id": "d87eb8b0155f",
+   "company": "GE HealthCare",
+   "title": "Biomedical Equipment Technician Apprentice",
+   "location": "Remote",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051029",
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29",
+   "score": 30,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "health",
+    "quality"
+   ]
+  },
+  {
    "id": "480d441a6f56",
    "company": "Amgen",
    "title": "Associate Manufacturing-Days",
@@ -3496,8 +3354,8 @@
    "posted": "2026-12-18",
    "firstSeen": "2000-01-01",
    "score": 29,
-   "why": "Asks for 2 years; names software or skills on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water. Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©",
+   "why": "Asks for 2 years; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water. Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
@@ -3530,71 +3388,6 @@
    "v": 4
   },
   {
-   "id": "bf56c725e1ee",
-   "company": "Thermo Fisher",
-   "title": "Technical Support Specialist, Trace Elemental Analysis (ICP-MS, ICP-OES, AA) - REMOTE",
-   "location": "Pittsburgh, Pennsylvania, USA",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Pittsburgh-Pennsylvania-USA/Technical-Support-Specialist--Trace-Elemental-Analysis--ICP-MS--ICP-OES--AA----REMOTE_R-01379470-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 28,
-   "why": "Asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "rnd",
-    "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "730796e446c5",
-   "company": "Thermo Fisher",
-   "title": "QC Reviewer: Data/Lab Review",
-   "location": "Worcester, Massachusetts, USA",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Worcester-Massachusetts-USA/QC-Reviewer--Data-Lab-Review_R-01380075",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 28,
-   "why": "Asks for 2 years.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "rnd",
-    "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "67caf0dd2dcf",
-   "company": "Thermo Fisher",
-   "title": "Scientist - Bioanalytical LCMS Research and Development",
-   "location": "Richmond, Virginia, USA",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Richmond-Virginia-USA/Scientist---Bioanalytical-LCMS-Research-and-Development_R-01378881",
-   "posted": "2026-12-25",
-   "firstSeen": "2026-12-25",
-   "score": 28,
-   "why": "Asks for 2 years.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "$28ÃÂ¢ÃÂÃÂ29/hr",
-   "payHigh": 60320,
-   "cats": [
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
    "id": "cd382c2b460f",
    "company": "Vertex",
    "title": "Summer Intern 2027, Process Chemistry, MSAT - PhD",
@@ -3608,7 +3401,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
    "payHigh": 104000,
    "cats": [
     "process"
@@ -3624,58 +3417,15 @@
    "posted": "2026-12-17",
    "firstSeen": "2000-01-01",
    "score": 26,
-   "why": "Different engineering field; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for SCADA, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+   "why": "Different engineering field; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Asks for SCADA, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$80kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ120k",
+   "pay": "$80kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ120k",
    "payHigh": 120000,
    "cats": [
     "water"
-   ],
-   "v": 4
-  },
-  {
-   "id": "25e8eee874b1",
-   "company": "Amgen",
-   "title": "Mfg Validation Associate",
-   "location": "US - North Carolina - Holly Springs",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---North-Carolina---Holly-Springs/Associate-Mfg-I_R-261966",
-   "posted": "2026-12-18",
-   "firstSeen": "2000-01-01",
-   "score": 26,
-   "why": "Asks for 4+ years; validation work, common first job for ChemE grads.",
-   "fit": "Your process design work and state-compliance sampling at the water plant",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 4,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "af5d2d357bc3",
-   "company": "DuPont",
-   "title": "Administrative Operations Specialist, Digital Enablement",
-   "location": "Wimington, Delaware",
-   "url": "https://dupont.wd5.myworkdayjobs.com/en-US/Jobs/job/Wimington-Delaware/Administrative-Operations-Specialist--Digital-Enablement_250427W",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 25,
-   "why": "Asks for 2 years.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "rnd",
-    "quality"
    ],
    "v": 4
   },
@@ -3693,7 +3443,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
-   "pay": "$90kÃÂ¢ÃÂÃÂ110k",
+   "pay": "$90kÃÂÃÂ¢ÃÂÃÂÃÂÃÂ110k",
    "payHigh": 110000,
    "cats": [
     "water",
@@ -3702,32 +3452,10 @@
    "v": 4
   },
   {
-   "id": "23531422da47",
-   "company": "GE HealthCare",
-   "title": "Biomedical Equipment Technician 1",
-   "location": "2 Locations",
-   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Biomedical-Technician-I---St-Louis--MO_R4050922-1",
-   "posted": "2026-12-21",
-   "firstSeen": "2026-12-27",
-   "score": 25,
-   "why": "Asks for 2 years.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "health",
-    "quality"
-   ],
-   "v": 4
-  },
-  {
    "id": "c115054e157d",
    "company": "Natera",
    "title": "Scientist R&D",
-   "location": "US Remote",
+   "location": "Boulder, CO",
    "url": "https://job-boards.greenhouse.io/natera/jobs/6291998004",
    "posted": "2026-12-21",
    "firstSeen": "2000-01-01",
@@ -3767,23 +3495,24 @@
    "v": 4
   },
   {
-   "id": "7f1fde4f31f5",
-   "company": "Amgen",
-   "title": "Specialist Manufacturing",
-   "location": "US - Rhode Island - West Greenwich",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Rhode-Island---West-Greenwich/Specialist-Manufacturing_R-263439",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
+   "id": "a889a8d48655",
+   "company": "Axogen",
+   "title": "Material Control Technician - 1st shift",
+   "location": "Vandalia, Ohio, United States",
+   "url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8985563002",
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-21",
    "score": 23,
-   "why": "Asks for 2 years.",
+   "why": "Entry lab or plant support, not engineering.",
    "fit": "Your hands-on plant operations internship at Georgetown Water",
    "kind": "full-time",
    "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
+   "years": null,
+   "pay": "$21/hr",
+   "payHigh": 43680,
    "cats": [
-    "process"
+    "health",
+    "quality"
    ],
    "v": 4
   },
@@ -3809,28 +3538,6 @@
    "v": 4
   },
   {
-   "id": "a889a8d48655",
-   "company": "Axogen",
-   "title": "Material Control Technician - 1st shift",
-   "location": "Vandalia, Ohio, United States",
-   "url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8985563002",
-   "posted": "2026-12-15",
-   "firstSeen": "2026-12-21",
-   "score": 23,
-   "why": "Entry lab or plant support, not engineering.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "$21/hr",
-   "payHigh": 43680,
-   "cats": [
-    "health",
-    "quality"
-   ],
-   "v": 4
-  },
-  {
    "id": "b7e787e6e4fd",
    "company": "Xylem",
    "title": "Quality Control Technician",
@@ -3852,28 +3559,6 @@
    "v": 4
   },
   {
-   "id": "0f02efa22b6a",
-   "company": "Axogen",
-   "title": "Processing Technician- 2nd shift",
-   "location": "Vandalia, Ohio, United States",
-   "url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8934930002",
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-21",
-   "score": 22,
-   "why": "Part-time or shift work.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "$23/hr",
-   "payHigh": 47840,
-   "cats": [
-    "health",
-    "quality"
-   ],
-   "v": 4
-  },
-  {
    "id": "e12d01902216",
    "company": "Abbott",
    "title": "Manufacturing Operator - Processing - 3rd Shift Altavista",
@@ -3887,7 +3572,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$19Ã¢ÂÂ38/hr",
+   "pay": "$19ÃÂ¢ÃÂÃÂ38/hr",
    "payHigh": 79352,
    "cats": [
     "process",
@@ -3926,8 +3611,8 @@
    "posted": "2026-12-21",
    "firstSeen": "2000-01-01",
    "score": 21,
-   "why": "Different engineering field; asks for 2 years; names software or skills on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for MATLAB, which is on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©",
+   "why": "Different engineering field; asks for 2 years; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Asks for MATLAB, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
@@ -3938,64 +3623,6 @@
     "process"
    ],
    "v": 4
-  },
-  {
-   "id": "5695c2d8a9ca",
-   "company": "BD",
-   "title": "Manufacturing Maintenance Technician",
-   "location": "USA UT - Sandy",
-   "url": "https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-UT---Sandy/Manufacturing-Maintenance-Technician_R-562341-1",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "Asks for 2 years.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "$33â53/hr",
-   "payHigh": 110864,
-   "cats": [
-    "process",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "e80e5bda0614",
-   "company": "IQVIA",
-   "title": "Laboratory Associate",
-   "location": "Valencia, CA, United States of America",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Valencia-CA-United-States-of-America/Laboratory-Associate_R1560780",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "rnd",
-    "health"
-   ]
-  },
-  {
-   "id": "051fcd13acf4",
-   "company": "IQVIA",
-   "title": "Pre-Analytical Biorepository Associate",
-   "location": "Valencia, CA, United States of America",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Valencia-CA-United-States-of-America/Pre-Analytical-Biorepository-Associate_R1550147-1",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "rnd",
-    "health"
-   ]
   },
   {
    "id": "cb5480a00557",
@@ -4050,93 +3677,6 @@
    "cats": [
     "rnd",
     "health"
-   ]
-  },
-  {
-   "id": "dd1e178bac8b",
-   "company": "McKesson",
-   "title": "Operations Intern - Summer 2027 - West Sacramento, CA",
-   "location": "USA, CA, West Sacramento",
-   "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-CA-West-Sacramento/Operations-Intern---Summer-2027---West-Sacramento--CA_JR0157214-1",
-   "posted": "2026-12-15",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
-   "kind": "internship",
-   "cats": [
-    "health"
-   ]
-  },
-  {
-   "id": "10575ac7a8dc",
-   "company": "McKesson",
-   "title": "Operations Intern - Summer 2027 - Santa Fe Springs, CA",
-   "location": "USA, CA, Santa Fe Springs",
-   "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-CA-Santa-Fe-Springs/Operations-Intern---Summer-2027---Santa-Fe-Springs--CA_JR0158204-1",
-   "posted": "2026-12-15",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
-   "kind": "internship",
-   "cats": [
-    "health"
-   ]
-  },
-  {
-   "id": "0e00e293be62",
-   "company": "McKesson",
-   "title": "Quality Specialist, Kitting Operations",
-   "location": "USA, GA, Ellabell",
-   "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-GA-Ellabell/Quality-Specialist--Kitting-Operations_JR0157355",
-   "posted": "2026-12-15",
-   "firstSeen": "2026-12-28",
-   "score": 20,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "quality",
-    "health"
-   ]
-  },
-  {
-   "id": "f05fb93058f0",
-   "company": "McKesson",
-   "title": "Oncology Research Pharmacy Technician",
-   "location": "USA, CO, Denver",
-   "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-CO-Denver/Oncology-Research-Pharmacy-Technician_JR0157480-1",
-   "posted": "2026-12-15",
-   "firstSeen": "2026-12-28",
-   "score": 20,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "rnd",
-    "health"
-   ]
-  },
-  {
-   "id": "616545df9ad7",
-   "company": "Novartis",
-   "title": "Quality Assurance Specialist, Batch Disposition",
-   "location": "Durham",
-   "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Durham/Quality-Assurance-Specialist--Batch-Disposition_REQ-10088639-1",
-   "posted": "2026-12-15",
-   "firstSeen": "2026-12-27",
-   "score": 20,
-   "why": "",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "quality"
    ]
   },
   {
@@ -4228,6 +3768,49 @@
    ]
   },
   {
+   "id": "849ebada9025",
+   "company": "Agilent",
+   "title": "QC Analyst - Raw Materials (Night Shift)",
+   "location": "US-CO-Frederick",
+   "url": "https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-CO-Frederick/QC-Analyst---Raw-Materials_4038725",
+   "posted": "2026-12-17",
+   "firstSeen": "2000-01-01",
+   "score": 20,
+   "why": "Part-time or shift work; asks for 2 years.",
+   "fit": "Your DO and pH sampling for state regulatory compliance",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 2,
+   "pay": "$34ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ54/hr",
+   "payHigh": 112008,
+   "cats": [
+    "quality"
+   ],
+   "v": 4
+  },
+  {
+   "id": "302479952340",
+   "company": "DuPont",
+   "title": "Process Equipment Operator ll",
+   "location": "Joliet, Illinois",
+   "url": "https://dupont.wd5.myworkdayjobs.com/en-US/Jobs/job/Joliet-Illinois/Process-Equipment-Operator-ll_250702W",
+   "posted": "2026-12-17",
+   "firstSeen": "2000-01-01",
+   "score": 20,
+   "why": "Asks for 2 years.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 2,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "process",
+    "water"
+   ],
+   "v": 4
+  },
+  {
    "id": "5480d18ccab6",
    "company": "McKesson",
    "title": "Associate Biomed Technician",
@@ -4260,66 +3843,6 @@
    "cats": [
     "health"
    ]
-  },
-  {
-   "id": "219d3a4c6540",
-   "company": "McKesson",
-   "title": "Business Process Analyst, Pricing",
-   "location": "USA, TX, Irving",
-   "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-TX-Irving/Business-Process-Analyst--Pricing_JR0157158-1",
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-28",
-   "score": 20,
-   "why": "",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "health"
-   ]
-  },
-  {
-   "id": "849ebada9025",
-   "company": "Agilent",
-   "title": "QC Analyst - Raw Materials (Night Shift)",
-   "location": "US-CO-Frederick",
-   "url": "https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-CO-Frederick/QC-Analyst---Raw-Materials_4038725",
-   "posted": "2026-12-17",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "Part-time or shift work; asks for 2 years.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "$34ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ54/hr",
-   "payHigh": 112008,
-   "cats": [
-    "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "302479952340",
-   "company": "DuPont",
-   "title": "Process Equipment Operator ll",
-   "location": "Joliet, Illinois",
-   "url": "https://dupont.wd5.myworkdayjobs.com/en-US/Jobs/job/Joliet-Illinois/Process-Equipment-Operator-ll_250702W",
-   "posted": "2026-12-17",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "Asks for 2 years.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "process",
-    "water"
-   ],
-   "v": 4
   },
   {
    "id": "a09454bc505b",
@@ -4374,15 +3897,15 @@
    "score": 20,
    "why": "Asks for 2 years.",
    "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
    "kind": "full-time",
+   "by": "keywords",
    "years": 2,
    "pay": "",
    "payHigh": 0,
-   "v": 4,
    "cats": [
     "health"
-   ]
+   ],
+   "v": 4
   },
   {
    "id": "4b4720624e4b",
@@ -4402,21 +3925,19 @@
    ]
   },
   {
-   "id": "3c1f7c6fd70d",
-   "company": "McKesson",
-   "title": "Associate Biomed Technician",
-   "location": "USA, FL, Jacksonville",
-   "url": "https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-FL-Jacksonville/Associate-Biomed-Technician_JR0159150",
+   "id": "b309ce425e58",
+   "company": "Sanofi",
+   "title": "2027 Summer Internship Opportunities, Framingham, MA",
+   "location": "Framingham, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Intern-Opportunities--Framingham--MA_R2871175",
    "posted": "2026-12-18",
-   "firstSeen": "2026-12-28",
+   "firstSeen": "2026-12-29",
    "score": 20,
    "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "fit": "Your biochemical engineering degree (May 2027)",
    "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "health"
-   ]
+   "kind": "internship",
+   "cats": []
   },
   {
    "id": "2a3d19440faf",
@@ -4522,42 +4043,6 @@
    ]
   },
   {
-   "id": "f6d396328391",
-   "company": "Baxter",
-   "title": "Formulation Technician (7:00pm-7:00am)",
-   "location": "Marion, North Carolina",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Formulation-Technician--7-00pm-7-00am-_JR-214629-1",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "rnd",
-    "health"
-   ]
-  },
-  {
-   "id": "280137fad466",
-   "company": "Baxter",
-   "title": "Formulation Technician (7:00pm-7:00am)",
-   "location": "Marion, North Carolina",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Formulation-Technician--7-00pm-7-00am-_JR-214630-2",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 20,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "rnd",
-    "health"
-   ]
-  },
-  {
    "id": "6a627e573ba6",
    "company": "Sanofi",
    "title": "Product Owner Regulatory Innovation & Modernization",
@@ -4607,15 +4092,15 @@
    "score": 20,
    "why": "Asks for 2 years.",
    "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
    "kind": "full-time",
+   "by": "keywords",
    "years": 2,
    "pay": "",
    "payHigh": 0,
-   "v": 4,
    "cats": [
     "health"
-   ]
+   ],
+   "v": 4
   },
   {
    "id": "e6ea2952857c",
@@ -4669,24 +4154,6 @@
    ]
   },
   {
-   "id": "17c3b53c9f43",
-   "company": "Baxter",
-   "title": "Quality Technician, Documentation Center",
-   "location": "Round Lake, Illinois",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Quality-Technician--Documentation-Center_JR-213891-1",
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "score": 20,
-   "why": "",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": [
-    "quality",
-    "health"
-   ]
-  },
-  {
    "id": "7a439de9755d",
    "company": "GE HealthCare",
    "title": "Biomedical Equipment Technician 1",
@@ -4709,21 +4176,64 @@
    "v": 4
   },
   {
-   "id": "7a291285a707",
-   "company": "Novartis",
-   "title": "Executive Administrative Assistant, P&O Biomedical Research",
-   "location": "Cambridge (USA)",
-   "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Cambridge-USA/Executive-Administrative-Assistant--P-O-Biomedical-Research_REQ-10095464-2",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-27",
+   "id": "92d17eecbd35",
+   "company": "Sanofi",
+   "title": "Maintenance Technician - 1st Shift",
+   "location": "Framingham, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Framingham-MA/Maintenance-Execution-Technician-First-Shift_R2877472",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-29",
    "score": 20,
    "why": "",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
    "by": "keywords",
    "kind": "full-time",
-   "cats": [
-    "rnd"
-   ]
+   "cats": []
+  },
+  {
+   "id": "3fa86192a910",
+   "company": "Sanofi",
+   "title": "Maintenance Technician - 1st Shift",
+   "location": "Framingham, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Framingham-MA/Maintenance-Technician---1st-Shift_R2878485-1",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-29",
+   "score": 20,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": []
+  },
+  {
+   "id": "f96e11d864fd",
+   "company": "Sanofi",
+   "title": "Maintenance Technician 1st Shift",
+   "location": "Framingham, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Framingham-MA/Maintenance-Technician-2nd-Shift_R2878671-1",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-29",
+   "score": 20,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": []
+  },
+  {
+   "id": "3e31a9e537c6",
+   "company": "Sanofi",
+   "title": "Maintenance Technician",
+   "location": "Northborough, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Northborough-MA/Maintenance-Technician_R2878678-1",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-29",
+   "score": 20,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": []
   },
   {
    "id": "b642fc216ee1",
@@ -4753,81 +4263,111 @@
    "score": 20,
    "why": "Asks for 2 years.",
    "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
    "kind": "full-time",
+   "by": "keywords",
    "years": 2,
    "pay": "",
    "payHigh": 0,
-   "v": 4,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "ad0f3dfa8a6a",
+   "company": "IQVIA",
+   "title": "Clinical Research Coordinator I",
+   "location": "South Ogden, UT, United States of America",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/South-Ogden-UT-United-States-of-America/CRC-I_R1579930",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 20,
+   "why": "",
+   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": [
+    "rnd",
+    "health"
+   ]
+  },
+  {
+   "id": "b3cfe8f089a3",
+   "company": "GE HealthCare",
+   "title": "Biomedical Equipment Technician Apprentice",
+   "location": "Remote",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Biomedical-Equipment-Technician-Apprentice_R4051031-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 20,
+   "why": "",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
    "cats": [
     "health"
    ]
   },
   {
-   "id": "7628464842e7",
-   "company": "Baxter",
-   "title": "Production Associate - Pouch (2:30pm - 10:30pm)",
-   "location": "Marion, North Carolina",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Production-Associate---Pouch--2-30pm---10-30pm-_JR-214927",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 19,
-   "why": "Asks for 18+ years; hands-on manufacturing role.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
+   "id": "cb5632092b94",
+   "company": "Sanofi",
+   "title": "QC Analyst",
+   "location": "Swiftwater, PA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/QC-Analyst_R2882738",
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-29",
+   "score": 20,
+   "why": "",
+   "fit": "Your DO and pH sampling for state regulatory compliance",
    "by": "keywords",
-   "years": 18,
-   "pay": "",
-   "payHigh": 0,
+   "kind": "full-time",
    "cats": [
-    "process",
-    "health"
-   ],
-   "v": 4
+    "quality"
+   ]
   },
   {
-   "id": "bc729e683ad3",
+   "id": "9aec68a526e8",
    "company": "Baxter",
-   "title": "Production Associate - Fill (2:30pm - 10:30pm)",
+   "title": "Production Technician I, Fill",
    "location": "Marion, North Carolina",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Production-Associate---Fill--2-30pm---10-30pm-_JR-214926",
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-26",
+   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Production-Technician-I--Fill_JR-214057-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
    "score": 19,
    "why": "Asks for 18+ years; hands-on manufacturing role.",
    "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
    "by": "keywords",
+   "kind": "full-time",
    "years": 18,
    "pay": "",
    "payHigh": 0,
+   "v": 4,
    "cats": [
     "process",
     "health"
-   ],
-   "v": 4
+   ]
   },
   {
-   "id": "3d052c7fb544",
+   "id": "4a4dd50633f3",
    "company": "Baxter",
-   "title": "Production Technician I, Fill (7:00am-7:00pm)",
+   "title": "Production Technician I, Pouch (7:00am-7:00pm)",
    "location": "Marion, North Carolina",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Production-Technician-I--Fill--7-00am-7-00pm-_JR-213969-1",
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-22",
+   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Marion-North-Carolina/Production-Technician-I--Pouch--7-00am-7-00pm-_JR-212750-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
    "score": 19,
    "why": "Asks for 18+ years; hands-on manufacturing role.",
    "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
    "by": "keywords",
+   "kind": "full-time",
    "years": 18,
    "pay": "",
    "payHigh": 0,
+   "v": 4,
    "cats": [
     "process",
     "health"
-   ],
-   "v": 4
+   ]
   },
   {
    "id": "f885eec857c4",
@@ -4843,7 +4383,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 5,
-   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ100k",
+   "pay": "$85kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ100k",
    "payHigh": 100000,
    "cats": [
     "quality"
@@ -4858,27 +4398,6 @@
    "url": "https://job-boards.greenhouse.io/twistbioscience/jobs/8402719",
    "posted": "2026-12-18",
    "firstSeen": "2026-12-21",
-   "score": 17,
-   "why": "Asks for 4+ years; quality role in a plant.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 4,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "7cd20fbfeaea",
-   "company": "Pfizer",
-   "title": "Quality Assurance Associate",
-   "location": "United States - New York - Pearl River",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Quality-Assurance-Associate_4969044-2",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
    "score": 17,
    "why": "Asks for 4+ years; quality role in a plant.",
    "fit": "Your DO and pH sampling for state regulatory compliance",
@@ -4922,8 +4441,8 @@
    "posted": "2026-12-15",
    "firstSeen": "2000-01-01",
    "score": 16,
-   "why": "Asks for 3+ years; asks for a ChemE / bioengineering degree; names software or skills on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©",
+   "why": "Asks for 3+ years; asks for a ChemE / bioengineering degree; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Asks for reactor design, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": 3,
@@ -4944,12 +4463,12 @@
    "posted": "",
    "firstSeen": "2026-12-21",
    "score": 16,
-   "why": "Outside your field; asks for a ChemE / bioengineering degree; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for MATLAB, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+   "why": "Outside your field; asks for a ChemE / bioengineering degree; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Asks for MATLAB, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
    "payHigh": 104000,
    "cats": [
     "health"
@@ -5014,7 +4533,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$136kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ227k",
+   "pay": "$136kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ227k",
    "payHigh": 226875,
    "cats": [
     "rnd",
@@ -5036,7 +4555,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 0,
-   "pay": "$78kÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ130k",
+   "pay": "$78kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ130k",
    "payHigh": 129500,
    "cats": [
     "quality",
@@ -5103,43 +4622,6 @@
    "pay": "",
    "payHigh": 0,
    "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "a4a154c3c1bf",
-   "company": "GSK",
-   "title": "Full Stack Engineer - Twins & Physical AI",
-   "location": "4 Locations",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/UK--London--New-Oxford-Street/Full-Stack-Engineer---Twins---Physical-AI_450982",
-   "posted": "2026-12-28",
-   "firstSeen": "2026-12-28",
-   "score": 15,
-   "why": "Different field.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
-   "kind": "full-time",
-   "cats": []
-  },
-  {
-   "id": "c93bcdcd7fb7",
-   "company": "BD",
-   "title": "Facilities Engineer",
-   "location": "USA CT - Canaan",
-   "url": "https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-CT---Canaan/Facilities-Engineer_R-560121",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 13,
-   "why": "Asks for 5+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 5,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "water",
     "health"
    ],
    "v": 4
@@ -5222,15 +4704,15 @@
    "score": 13,
    "why": "Needs a license; matches your water-plant internship; asks for a ChemE / bioengineering degree.",
    "fit": "Your SCADA and pump-control work at Georgetown Water. Asks for the engineering degree you're finishing",
-   "by": "keywords",
    "kind": "internship",
+   "by": "keywords",
    "years": null,
    "pay": "",
    "payHigh": 0,
-   "v": 4,
    "cats": [
     "water"
-   ]
+   ],
+   "v": 4
   },
   {
    "id": "a558818f6ac5",
@@ -5263,8 +4745,8 @@
    "posted": "2026-12-23",
    "firstSeen": "2000-01-01",
    "score": 11,
-   "why": "Entry lab or plant support, not engineering; asks for 15+ years; names software or skills on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for SCADA, which is on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©",
+   "why": "Entry lab or plant support, not engineering; asks for 15+ years; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
+   "fit": "Asks for SCADA, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
    "kind": "full-time",
    "by": "keywords",
    "years": 15,
@@ -5343,29 +4825,6 @@
    "v": 4
   },
   {
-   "id": "564495299ad9",
-   "company": "Johnson & Johnson",
-   "title": "Reliability Technician (Nights)",
-   "location": "Wilson, North Carolina, United States of America",
-   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Wilson-North-Carolina-United-States-of-America/Reliability-Technician--Nights-_R-117064",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 9,
-   "why": "Asks for 6+ years; names software or skills on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water. Asks for SCADA, which is on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 6,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "water",
-    "process",
-    "health"
-   ],
-   "v": 4
-  },
-  {
    "id": "3120c23eee36",
    "company": "Bristol Myers Squibb",
    "title": "Devens Fall Co-Op (Supply Chain / Operational Excellence/ Quality Compliance)",
@@ -5379,7 +4838,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": null,
-   "pay": "$24Ã¢ÂÂ45/hr",
+   "pay": "$24ÃÂ¢ÃÂÃÂ45/hr",
    "payHigh": 93600,
    "cats": [
     "quality"
@@ -5429,28 +4888,6 @@
    "v": 4
   },
   {
-   "id": "1daf80975054",
-   "company": "Pfizer",
-   "title": "Quality Investigator, Environmental Control",
-   "location": "United States - North Carolina - Rocky Mount",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---North-Carolina---Rocky-Mount/Quality-Investigator--Environmental-Control_4969595-1",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 8,
-   "why": "Asks for 4+ years.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 4,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "water",
-    "quality"
-   ],
-   "v": 4
-  },
-  {
    "id": "51367a484186",
    "company": "Thermo Fisher",
    "title": "Quality Specialist - Regulatory Affairs",
@@ -5468,91 +4905,6 @@
    "payHigh": 0,
    "cats": [
     "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "3cda2eaf33eb",
-   "company": "Vertex",
-   "title": "Summer Intern 2027, Drug Metabolism & Pharmacokinetics",
-   "location": "San Diego, CA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 6,
-   "why": "Outside your field; names software or skills on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©.",
-   "fit": "Asks for kinetics, which is on your rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "$23ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
-   "payHigh": 66560,
-   "cats": [
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "256ec736aaae",
-   "company": "Johnson & Johnson",
-   "title": "Principle Scientist Clin Pharm",
-   "location": "2 Locations",
-   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/Principle-Scientist-Clin-Pharm_R-117660",
-   "posted": "2026-12-24",
-   "firstSeen": "2026-12-24",
-   "score": 6,
-   "why": "Asks for 3+ years; names software or skills on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©.",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control. Asks for MATLAB and kinetics, both on your rÃÂÃÂÃÂÃÂ©sumÃÂÃÂÃÂÃÂ©",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 3,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "rnd",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "76abf8e7ce07",
-   "company": "Pfizer",
-   "title": "Scientist Biology",
-   "location": "United States - California - San Diego",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---California---San-Diego/Scientist-Biology_4968886-2",
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-27",
-   "score": 5,
-   "why": "Asks for 4+ years.",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control. Asks for kinetics, which is on your rÃ©sumÃ©",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 4,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "adbe3a732d00",
-   "company": "DuPont",
-   "title": "Certified Industrial Hygienist, Technical Support & Training",
-   "location": "8 Locations",
-   "url": "https://dupont.wd5.myworkdayjobs.com/en-US/Jobs/job/Richmond-Virginia/Certified-Industrial-Hygienist--Technical-Support---Training_250439W",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 5,
-   "why": "Asks for 5+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 5,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "water"
    ],
    "v": 4
   },
@@ -5578,6 +4930,27 @@
    "v": 4
   },
   {
+   "id": "2b74db8d66af",
+   "company": "GE HealthCare",
+   "title": "Operations Coordinator - East, FL",
+   "location": "Remote",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Remote/Operations-Coordinator---East--FL_R4050770-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 5,
+   "why": "Asks for 6+ years.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 6,
+   "pay": "",
+   "payHigh": 0,
+   "v": 4,
+   "cats": [
+    "health"
+   ]
+  },
+  {
    "id": "11f486dea293",
    "company": "BD",
    "title": "Manufacturing Maintenance Technician",
@@ -5591,7 +4964,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 3,
-   "pay": "$30ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ48/hr",
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ48/hr",
    "payHigh": 99216,
    "cats": [
     "process",
@@ -5621,173 +4994,22 @@
    "v": 4
   },
   {
-   "id": "425ca92fdf7f",
-   "company": "Pfizer",
-   "title": "Internal Medicine Health & Science System Specialist - Harrisburg, PA",
-   "location": "United States - Pennsylvania - Remote",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Pennsylvania---Remote/Internal-Medicine-Health---Science-System-Specialist---Harrisburg--PA_4959306-1",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
+   "id": "2205604c9de6",
+   "company": "Medtronic",
+   "title": "Clinical Specialist, Deep Brain Stimulation (DBS) - Iowa City / Des Moines, IA",
+   "location": "2 Locations",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Iowa-City-Iowa-United-States-of-America/Clinical-Specialist--Deep-Brain-Stimulation--DBS----Iowa-City---Des-Moines--IA_R80251-2",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-27",
    "score": 0,
-   "why": "Asks for 3+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 3,
-   "pay": "$109kÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ251k",
-   "payHigh": 250700,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "22f4e19e5d00",
-   "company": "Amgen",
-   "title": "Graduate Intern - CMC (Summer 2027)",
-   "location": "United States - Remote",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Needs a license; asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
-   "payHigh": 85696,
-   "cats": [
-    "process",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "26024508c917",
-   "company": "Amgen",
-   "title": "Grad Intern - Regulatory Writing (Summer 2027)",
-   "location": "United States - Remote",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Regulatory-Writing--Summer-2027-_R-263680",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Outside your field; needs a license.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$35ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ41/hr",
-   "payHigh": 85696,
-   "cats": [
-    "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "723c226d04ec",
-   "company": "Amgen",
-   "title": "Protein Chemistry Grad Intern-Summer 2027",
-   "location": "US - California - Thousand Oaks",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Protein-Chemistry-Grad-Intern-Summer-2027_R-264386",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Needs a license; asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
-   "payHigh": 85696,
-   "cats": [
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "2de3c4c67987",
-   "company": "Amgen",
-   "title": "Grad Intern Regulatory Science (Summer 2027)",
-   "location": "United States - Remote",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern-Regulatory-Science--Summer-2027-_R-263714",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Needs a license; asks for 18+ years.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
-   "payHigh": 85696,
-   "cats": [
-    "quality"
-   ],
-   "v": 4
-  },
-  {
-   "id": "5fbff730c4e0",
-   "company": "Danaher",
-   "title": "Industrial Maintenance Technician I (5:45pm - 6:15am 4 On/4 Off Schedule)",
-   "location": "Pensacola, Florida, United States",
-   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Industrial-Maintenance-Technician-I--5-45pm---6-15am-4-On-4-Off-Schedule-_R1321660",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Asks for 4+ years.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 4,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "water",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "0edcf0bf3dc2",
-   "company": "Danaher",
-   "title": "Industrial Maintenance Technician I (5:45pm-6:15am 4 day on / 4 day off)",
-   "location": "Pensacola, Florida, United States",
-   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Industrial-Maintenance-Technician-I--5-45pm-6-15am-4-day-on---4-day-off-_R1321658",
-   "posted": "2026-12-14",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Asks for 4+ years.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 4,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "water",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "db5b86948140",
-   "company": "Natera",
-   "title": "Associate Clinical Oncology Specialist",
-   "location": "Nashville, TN",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6291336004",
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Sales or clinical-support role; asks for 2 years.",
+   "why": "Needs a license; asks for 2 years.",
    "fit": "Your biochemical engineering degree (May 2027)",
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
-   "pay": "$110kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ130k",
-   "payHigh": 130000,
+   "pay": "",
+   "payHigh": 0,
    "cats": [
-    "rnd",
     "health"
    ],
    "v": 4
@@ -5806,96 +5028,10 @@
    "kind": "internship",
    "by": "keywords",
    "years": 18,
-   "pay": "$35ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ41/hr",
+   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
    "payHigh": 85696,
    "cats": [
     "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "2205604c9de6",
-   "company": "Medtronic",
-   "title": "Clinical Specialist, Deep Brain Stimulation (DBS) - Iowa City / Des Moines, IA",
-   "location": "2 Locations",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Iowa-City-Iowa-United-States-of-America/Clinical-Specialist--Deep-Brain-Stimulation--DBS----Iowa-City---Des-Moines--IA_R80251-2",
-   "posted": "2026-12-16",
-   "firstSeen": "2026-12-27",
-   "score": 0,
-   "why": "Needs a license; asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
-   "kind": "full-time",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "v": 4,
-   "cats": [
-    "health"
-   ]
-  },
-  {
-   "id": "9b47c5654f01",
-   "company": "Natera",
-   "title": "Clinical Oncology Specialist",
-   "location": "Philadelphia, PA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6294390004",
-   "posted": "2026-12-16",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Sales or clinical-support role; asks for 5+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 5,
-   "pay": "$195kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ225k",
-   "payHigh": 225000,
-   "cats": [
-    "rnd",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "964d2732cf30",
-   "company": "Amgen",
-   "title": "Grad Intern - Evidence Implementation (Summer 2027)",
-   "location": "United States - Remote",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Evidence-Implementation--Summer-2027-_R-264952",
-   "posted": "2026-12-17",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Needs a license; asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$35ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ41/hr",
-   "payHigh": 85696,
-   "cats": [
-    "health",
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "639dff6c153d",
-   "company": "Amgen",
-   "title": "Grad Intern – Global Regulatory Policy (Summer 2027)",
-   "location": "United States - Remote",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Regulatory-Policy--Summer-2027-_R-263543",
-   "posted": "2026-12-17",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Needs a license; asks for 18+ years.",
-   "fit": "Your DO and pH sampling for state regulatory compliance",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$35ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ41/hr",
-   "payHigh": 85696,
-   "cats": [
-    "quality"
    ],
    "v": 4
   },
@@ -5910,15 +5046,15 @@
    "score": 0,
    "why": "Needs a license; asks for 2 years.",
    "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
    "kind": "full-time",
+   "by": "keywords",
    "years": 2,
    "pay": "",
    "payHigh": 0,
-   "v": 4,
    "cats": [
     "health"
-   ]
+   ],
+   "v": 4
   },
   {
    "id": "ef33d5adf10b",
@@ -5956,7 +5092,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
-   "pay": "$70kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ85k",
+   "pay": "$70kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ85k",
    "payHigh": 85000,
    "cats": [
     "health"
@@ -5964,12 +5100,12 @@
    "v": 4
   },
   {
-   "id": "09191d764d89",
+   "id": "964d2732cf30",
    "company": "Amgen",
-   "title": "Global Development Biosimilars Grad Intern (Summer 2027)",
-   "location": "US - California - Thousand Oaks",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826",
-   "posted": "2026-12-18",
+   "title": "Grad Intern - Evidence Implementation (Summer 2027)",
+   "location": "United States - Remote",
+   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Evidence-Implementation--Summer-2027-_R-264952",
+   "posted": "2026-12-17",
    "firstSeen": "2000-01-01",
    "score": 0,
    "why": "Needs a license; asks for 18+ years.",
@@ -5977,7 +5113,7 @@
    "kind": "internship",
    "by": "keywords",
    "years": 18,
-   "pay": "$35ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ41/hr",
+   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
    "payHigh": 85696,
    "cats": [
     "health",
@@ -5986,24 +5122,23 @@
    "v": 4
   },
   {
-   "id": "18cad5289a0d",
+   "id": "639dff6c153d",
    "company": "Amgen",
-   "title": "Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)",
+   "title": "Grad Intern – Global Regulatory Policy (Summer 2027)",
    "location": "United States - Remote",
-   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223",
-   "posted": "2026-12-18",
+   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Regulatory-Policy--Summer-2027-_R-263543",
+   "posted": "2026-12-17",
    "firstSeen": "2000-01-01",
    "score": 0,
-   "why": "Supply-chain role, not engineering; asks for 18+ years; open to undergraduates.",
-   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "why": "Needs a license; asks for 18+ years.",
+   "fit": "Your DO and pH sampling for state regulatory compliance",
    "kind": "internship",
    "by": "keywords",
    "years": 18,
-   "pay": "",
-   "payHigh": 0,
+   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
+   "payHigh": 85696,
    "cats": [
-    "health",
-    "process"
+    "quality"
    ],
    "v": 4
   },
@@ -6080,7 +5215,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 2,
-   "pay": "$65kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ75k",
+   "pay": "$65kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ75k",
    "payHigh": 75000,
    "cats": [
     "process"
@@ -6088,23 +5223,338 @@
    "v": 4
   },
   {
-   "id": "c374bd866327",
-   "company": "Natera",
-   "title": "Clinical Lab Associate I",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6284219004",
+   "id": "09191d764d89",
+   "company": "Amgen",
+   "title": "Global Development Biosimilars Grad Intern (Summer 2027)",
+   "location": "US - California - Thousand Oaks",
+   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826",
    "posted": "2026-12-18",
+   "firstSeen": "2000-01-01",
+   "score": 0,
+   "why": "Needs a license; asks for 18+ years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
+   "by": "keywords",
+   "years": 18,
+   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
+   "payHigh": 85696,
+   "cats": [
+    "health",
+    "rnd"
+   ],
+   "v": 4
+  },
+  {
+   "id": "18cad5289a0d",
+   "company": "Amgen",
+   "title": "Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)",
+   "location": "United States - Remote",
+   "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223",
+   "posted": "2026-12-18",
+   "firstSeen": "2000-01-01",
+   "score": 0,
+   "why": "Supply-chain role, not engineering; asks for 18+ years; open to undergraduates.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "kind": "internship",
+   "by": "keywords",
+   "years": 18,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "health",
+    "process"
+   ],
+   "v": 4
+  },
+  {
+   "id": "5b28a5dab396",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Statistical Programming",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
+   "posted": "",
    "firstSeen": "2026-12-21",
    "score": 0,
-   "why": "Clinical-lab role that needs a lab license; entry lab or plant support, not engineering.",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
-   "kind": "full-time",
+   "why": "Outside your field.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
    "by": "keywords",
-   "years": 0,
-   "pay": "$29ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
-   "payHigh": 66560,
+   "years": null,
+   "pay": "$33ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "payHigh": 104000,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "307fe1547daa",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Epidemiology (Remote)",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "Outside your field.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
+   "by": "keywords",
+   "years": null,
+   "pay": "$35ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "payHigh": 104000,
    "cats": [
     "rnd",
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "57038b9272b2",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Chemistry/Chemical Biology",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "Asks for 18+ years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
+   "by": "keywords",
+   "years": 18,
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "payHigh": 104000,
+   "cats": [
+    "rnd"
+   ],
+   "v": 4
+  },
+  {
+   "id": "52d51791fd08",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Statistical Programming (Remote)",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "Outside your field.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
+   "by": "keywords",
+   "years": null,
+   "pay": "$26ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "payHigh": 104000,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "ac3a0e5d69a6",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Clinical Data Management",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "Supply-chain role, not engineering; sales or clinical-support role.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
+   "by": "keywords",
+   "years": null,
+   "pay": "$20ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
+   "payHigh": 56160,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "9092f09cab08",
+   "company": "Vertex",
+   "title": "Summer 2027 Internship, Biostatistics",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Internship--Biostatistics_REQ-30725-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "Outside your field; asks for 2 years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
+   "by": "keywords",
+   "years": 2,
+   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
+   "payHigh": 104000,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "44629aa01573",
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote)",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "Business role.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "internship",
+   "by": "keywords",
+   "years": null,
+   "pay": "$20ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
+   "payHigh": 66560,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "5425a03be8af",
+   "company": "Vertex",
+   "title": "Mechanical Engineer",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Mechanical-Engineer_REQ-30723",
+   "posted": "",
+   "firstSeen": "2026-12-21",
+   "score": 0,
+   "why": "Different engineering field; asks for 6+ years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 6,
+   "pay": "$106kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ159k",
+   "payHigh": 158800,
+   "cats": [
+    "rnd"
+   ],
+   "v": 4
+  },
+  {
+   "id": "cd3599c88c9a",
+   "company": "Medtronic",
+   "title": "Clinical Specialist, Pain Interventions - Salt Lake City, UT",
+   "location": "Salt Lake City, Utah, United States of America",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Salt-Lake-City-Utah-United-States-of-America/Clinical-Specialist--Pain-Interventions---Salt-Lake-City--UT_R78245",
+   "posted": "2026-12-21",
+   "firstSeen": "2000-01-01",
+   "score": 0,
+   "why": "Needs a license; asks for 2 years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 2,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "623f9e704143",
+   "company": "Medtronic",
+   "title": "Clinical Specialist, Pain Interventions - Manhattan, NY",
+   "location": "Manhattan, New York, United States of America",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Manhattan-New-York-United-States-of-America/Clinical-Specialist--Pain-Interventions---Manhattan--NY_R84276",
+   "posted": "2026-12-21",
+   "firstSeen": "2000-01-01",
+   "score": 0,
+   "why": "Needs a license; asks for 2 years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 2,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "bc7eddee5124",
+   "company": "Medtronic",
+   "title": "Clinical Specialist, Deep Brain Stimulation (DBS) - Colorado / Cheyenne, WY",
+   "location": "11 Locations",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Denver-Colorado-United-States-of-America/Clinical-Specialist--Deep-Brain-Stimulation--DBS----Colorado---Cheyenne--WY_R83740-1",
+   "posted": "2026-12-21",
+   "firstSeen": "2026-12-27",
+   "score": 0,
+   "why": "Needs a license; asks for 2 years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 2,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "218cd5da802f",
+   "company": "Stryker",
+   "title": "R&D Engineering Intern",
+   "location": "Tempe, Arizona",
+   "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+   "posted": "2026-12-21",
+   "firstSeen": "2000-01-01",
+   "score": 0,
+   "why": "Asks for 15+ years.",
+   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
+   "kind": "internship",
+   "by": "keywords",
+   "years": 15,
+   "pay": "",
+   "payHigh": 0,
+   "cats": [
+    "rnd",
+    "health"
+   ],
+   "v": 4
+  },
+  {
+   "id": "4441fa826ac9",
+   "company": "Baxter",
+   "title": "Intern - R&D - Electrical Engineering",
+   "location": "Round Lake, Illinois",
+   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1",
+   "posted": "2026-12-21",
+   "firstSeen": "2000-01-01",
+   "score": 0,
+   "why": "Different engineering field.",
+   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
+   "by": "keywords",
+   "kind": "internship",
+   "cats": [
+    "rnd",
+    "health"
+   ]
+  },
+  {
+   "id": "9b56cc84e804",
+   "company": "Natera",
+   "title": "Clinical Field Specialist",
+   "location": "United States",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6303922004",
+   "posted": "2026-12-21",
+   "firstSeen": "2000-01-01",
+   "score": 0,
+   "why": "Sales or clinical-support role.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": null,
+   "pay": "$165kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ195k",
+   "payHigh": 195000,
+   "cats": [
     "health"
    ],
    "v": 4
@@ -6166,324 +5616,10 @@
    "kind": "internship",
    "by": "keywords",
    "years": 18,
-   "pay": "$35ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ41/hr",
+   "pay": "$35ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ41/hr",
    "payHigh": 85696,
    "cats": [
     "rnd",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "5b28a5dab396",
-   "company": "Vertex",
-   "title": "Summer 2027 Intern, Statistical Programming",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Outside your field.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "$33ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
-   "payHigh": 104000,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "307fe1547daa",
-   "company": "Vertex",
-   "title": "Summer 2027 Intern, Epidemiology (Remote)",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Outside your field.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "$35ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
-   "payHigh": 104000,
-   "cats": [
-    "rnd",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "57038b9272b2",
-   "company": "Vertex",
-   "title": "Summer Intern 2027, Chemistry/Chemical Biology",
-   "location": "San Diego, CA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
-   "payHigh": 104000,
-   "cats": [
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "52d51791fd08",
-   "company": "Vertex",
-   "title": "Summer 2027 Intern, Statistical Programming (Remote)",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Outside your field.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "$26ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
-   "payHigh": 104000,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "ac3a0e5d69a6",
-   "company": "Vertex",
-   "title": "Summer 2027 Intern, Clinical Data Management",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Supply-chain role, not engineering; sales or clinical-support role.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "$20ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ27/hr",
-   "payHigh": 56160,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "9092f09cab08",
-   "company": "Vertex",
-   "title": "Summer 2027 Internship, Biostatistics",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Internship--Biostatistics_REQ-30725-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Outside your field; asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 2,
-   "pay": "$30ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ50/hr",
-   "payHigh": 104000,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "44629aa01573",
-   "company": "Vertex",
-   "title": "Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote)",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Business role.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "$20ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ32/hr",
-   "payHigh": 66560,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "ed340c09985c",
-   "company": "Vertex",
-   "title": "Spring Co-Op 2027, Supply Chain Master Data Management",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-Co-Op-2027--Supply-Chain-Master-Data-Management_REQ-31000-1",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Supply-chain role, not engineering.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "internship",
-   "by": "keywords",
-   "years": null,
-   "pay": "$25ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ35/hr",
-   "payHigh": 72800,
-   "cats": [
-    "process"
-   ],
-   "v": 4
-  },
-  {
-   "id": "5425a03be8af",
-   "company": "Vertex",
-   "title": "Mechanical Engineer",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Mechanical-Engineer_REQ-30723",
-   "posted": "",
-   "firstSeen": "2026-12-21",
-   "score": 0,
-   "why": "Different engineering field; asks for 6+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 6,
-   "pay": "$106kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ159k",
-   "payHigh": 158800,
-   "cats": [
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "cd3599c88c9a",
-   "company": "Medtronic",
-   "title": "Clinical Specialist, Pain Interventions - Salt Lake City, UT",
-   "location": "Salt Lake City, Utah, United States of America",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Salt-Lake-City-Utah-United-States-of-America/Clinical-Specialist--Pain-Interventions---Salt-Lake-City--UT_R78245",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Needs a license; asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "623f9e704143",
-   "company": "Medtronic",
-   "title": "Clinical Specialist, Pain Interventions - Manhattan, NY",
-   "location": "Manhattan, New York, United States of America",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Manhattan-New-York-United-States-of-America/Clinical-Specialist--Pain-Interventions---Manhattan--NY_R84276",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Needs a license; asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "bc7eddee5124",
-   "company": "Medtronic",
-   "title": "Clinical Specialist, Deep Brain Stimulation (DBS) - Colorado / Cheyenne, WY",
-   "location": "11 Locations",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Denver-Colorado-United-States-of-America/Clinical-Specialist--Deep-Brain-Stimulation--DBS----Colorado---Cheyenne--WY_R83740-1",
-   "posted": "2026-12-21",
-   "firstSeen": "2026-12-27",
-   "score": 0,
-   "why": "Needs a license; asks for 2 years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "by": "keywords",
-   "kind": "full-time",
-   "years": 2,
-   "pay": "",
-   "payHigh": 0,
-   "v": 4,
-   "cats": [
-    "health"
-   ]
-  },
-  {
-   "id": "218cd5da802f",
-   "company": "Stryker",
-   "title": "R&D Engineering Intern",
-   "location": "Tempe, Arizona",
-   "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Asks for 15+ years.",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
-   "kind": "internship",
-   "by": "keywords",
-   "years": 15,
-   "pay": "",
-   "payHigh": 0,
-   "cats": [
-    "rnd",
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "4441fa826ac9",
-   "company": "Baxter",
-   "title": "Intern - R&D - Electrical Engineering",
-   "location": "Round Lake, Illinois",
-   "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Different engineering field.",
-   "fit": "Your bioengineering coursework: antibody engineering, bioprocess control",
-   "by": "keywords",
-   "kind": "internship",
-   "cats": [
-    "rnd",
-    "health"
-   ]
-  },
-  {
-   "id": "9b56cc84e804",
-   "company": "Natera",
-   "title": "Clinical Field Specialist",
-   "location": "United States",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6303922004",
-   "posted": "2026-12-21",
-   "firstSeen": "2000-01-01",
-   "score": 0,
-   "why": "Sales or clinical-support role.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": null,
-   "pay": "$165kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ195k",
-   "payHigh": 195000,
-   "cats": [
     "health"
    ],
    "v": 4
@@ -6544,13 +5680,28 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 5,
-   "pay": "$195kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ225k",
+   "pay": "$195kÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ225k",
    "payHigh": 225000,
    "cats": [
     "rnd",
     "health"
    ],
    "v": 4
+  },
+  {
+   "id": "e432e4ce45bb",
+   "company": "Sanofi",
+   "title": "2027 Summer Co op Process and CMC Data Science Waltham MA",
+   "location": "Waltham, MA",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636",
+   "posted": "2026-12-22",
+   "firstSeen": "2026-12-29",
+   "score": 0,
+   "why": "Different engineering field.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "by": "keywords",
+   "kind": "full-time",
+   "cats": []
   },
   {
    "id": "7520501e473a",
@@ -6566,7 +5717,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": 3,
-   "pay": "$109kÃÂÃÂ¢ÃÂÃÂÃÂÃÂ251k",
+   "pay": "$109kÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ251k",
    "payHigh": 250700,
    "cats": [
     "health"
@@ -6574,46 +5725,111 @@
    "v": 4
   },
   {
-   "id": "c95b5acbcd9b",
-   "company": "Johnson & Johnson",
-   "title": "AI Full Stack Engineer- FDE",
-   "location": "Raritan, New Jersey, United States of America",
-   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Raritan-New-Jersey-United-States-of-America/AI-Full-Stack-Engineer--FDE_R-116349-1",
+   "id": "04769f0421be",
+   "company": "Illumina",
+   "title": "Global Analyst, Clinical & Commercial Partnering",
+   "location": "2 Locations",
+   "url": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---California---San-Diego/Global-Analyst--Clinical---Commercial-Partnering_44071-JOB-1",
    "posted": "2026-12-23",
    "firstSeen": "2026-12-24",
    "score": 0,
-   "why": "Different field; asks for 4+ years.",
+   "why": "Business role; asks for 5+ years.",
    "fit": "Your biochemical engineering degree (May 2027)",
    "kind": "full-time",
    "by": "keywords",
-   "years": 4,
-   "pay": "",
-   "payHigh": 0,
+   "years": 5,
+   "pay": "$98kÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ148k",
+   "payHigh": 147600,
    "cats": [
-    "health",
-    "process"
+    "health"
    ],
    "v": 4
   },
   {
-   "id": "1af883078795",
-   "company": "Thermo Fisher",
-   "title": "Biopharma Testing Services Coordinator",
-   "location": "19 Locations",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Remote-Tennessee-USA/Biopharma-Testing-Services-Coordinator_R-01378259",
+   "id": "f1fa028ed70a",
+   "company": "Abbott",
+   "title": "Sample Processing Associate - Weekend AM",
+   "location": "United States > Madison : 650 Forward Dr",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Sample-Processing-Associate---Weekend-AM_31170066",
    "posted": "2026-12-23",
    "firstSeen": "2026-12-24",
    "score": 0,
-   "why": "Asks for 3+ years.",
+   "why": "Part-time or shift work; asks for 18+ years.",
    "fit": "Your biochemical engineering degree (May 2027)",
    "kind": "full-time",
    "by": "keywords",
-   "years": 3,
-   "pay": "",
-   "payHigh": 0,
+   "years": 18,
+   "pay": "$15ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ30/hr",
+   "payHigh": 61672,
    "cats": [
     "health",
-    "water"
+    "rnd"
+   ],
+   "v": 4
+  },
+  {
+   "id": "e6fe2c40ab5f",
+   "company": "Abbott",
+   "title": "Sample Processing Associate - Weekend PM",
+   "location": "United States > Madison : 650 Forward Dr",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Clinical-Lab-Assoc-I--Pre-Analytical---Weekend-PM_31170436-1",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "score": 0,
+   "why": "Part-time or shift work; asks for 18+ years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 18,
+   "pay": "$15ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ30/hr",
+   "payHigh": 61672,
+   "cats": [
+    "health",
+    "rnd"
+   ],
+   "v": 4
+  },
+  {
+   "id": "7957deca1004",
+   "company": "Abbott",
+   "title": "Sample Processing Associate - Weekend PM",
+   "location": "United States > Madison : 650 Forward Dr",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Clinical-Lab-Assoc-I--Pre-Analytical---Weekend-PM_31170429-1",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "score": 0,
+   "why": "Part-time or shift work; asks for 18+ years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 18,
+   "pay": "$15ÃÂ¢ÃÂÃÂ30/hr",
+   "payHigh": 61672,
+   "cats": [
+    "health",
+    "rnd"
+   ],
+   "v": 4
+  },
+  {
+   "id": "66812b1b2185",
+   "company": "Abbott",
+   "title": "Sample Processing Associate - Weekend PM",
+   "location": "United States > Madison : 650 Forward Dr",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Clinical-Lab-Assoc-I--Pre-Analytical----Weekend-PM_31170437-1",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "score": 0,
+   "why": "Part-time or shift work; asks for 18+ years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "kind": "full-time",
+   "by": "keywords",
+   "years": 18,
+   "pay": "$15ÃÂ¢ÃÂÃÂ30/hr",
+   "payHigh": 61672,
+   "cats": [
+    "health",
+    "rnd"
    ],
    "v": 4
   },
@@ -6631,7 +5847,7 @@
    "kind": "full-time",
    "by": "keywords",
    "years": null,
-   "pay": "$24ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
+   "pay": "$24ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ34/hr",
    "payHigh": 70470,
    "cats": [
     "health",
@@ -6704,115 +5920,6 @@
    "v": 4
   },
   {
-   "id": "04769f0421be",
-   "company": "Illumina",
-   "title": "Global Analyst, Clinical & Commercial Partnering",
-   "location": "2 Locations",
-   "url": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---California---San-Diego/Global-Analyst--Clinical---Commercial-Partnering_44071-JOB-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 0,
-   "why": "Business role; asks for 5+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 5,
-   "pay": "$98kÃÂÃÂ¢ÃÂÃÂÃÂÃÂ148k",
-   "payHigh": 147600,
-   "cats": [
-    "health"
-   ],
-   "v": 4
-  },
-  {
-   "id": "f1fa028ed70a",
-   "company": "Abbott",
-   "title": "Sample Processing Associate - Weekend AM",
-   "location": "United States > Madison : 650 Forward Dr",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Sample-Processing-Associate---Weekend-AM_31170066",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 0,
-   "why": "Part-time or shift work; asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$15ÃÂ¢ÃÂÃÂ30/hr",
-   "payHigh": 61672,
-   "cats": [
-    "health",
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "e6fe2c40ab5f",
-   "company": "Abbott",
-   "title": "Sample Processing Associate - Weekend PM",
-   "location": "United States > Madison : 650 Forward Dr",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Clinical-Lab-Assoc-I--Pre-Analytical---Weekend-PM_31170436-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 0,
-   "why": "Part-time or shift work; asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$15ÃÂ¢ÃÂÃÂ30/hr",
-   "payHigh": 61672,
-   "cats": [
-    "health",
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "7957deca1004",
-   "company": "Abbott",
-   "title": "Sample Processing Associate - Weekend PM",
-   "location": "United States > Madison : 650 Forward Dr",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Clinical-Lab-Assoc-I--Pre-Analytical---Weekend-PM_31170429-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 0,
-   "why": "Part-time or shift work; asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$15Ã¢ÂÂ30/hr",
-   "payHigh": 61672,
-   "cats": [
-    "health",
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
-   "id": "66812b1b2185",
-   "company": "Abbott",
-   "title": "Sample Processing Associate - Weekend PM",
-   "location": "United States > Madison : 650 Forward Dr",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--650-Forward-Dr/Clinical-Lab-Assoc-I--Pre-Analytical----Weekend-PM_31170437-1",
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "score": 0,
-   "why": "Part-time or shift work; asks for 18+ years.",
-   "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
-   "by": "keywords",
-   "years": 18,
-   "pay": "$15Ã¢ÂÂ30/hr",
-   "payHigh": 61672,
-   "cats": [
-    "health",
-    "rnd"
-   ],
-   "v": 4
-  },
-  {
    "id": "f7e776554752",
    "company": "Takeda",
    "title": "Plasma Center Technician / Phlebotomist",
@@ -6834,25 +5941,132 @@
    "v": 4
   },
   {
-   "id": "cc49c36b4a86",
-   "company": "AstraZeneca",
-   "title": "【AstraZeneca】【GCS】Content Delivery Associate",
-   "location": "2 Locations",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Japan---Osaka/XMLNAME--AstraZeneca--GCS-Content-Delivery-Associate_R-267277",
-   "posted": "2026-12-25",
-   "firstSeen": "2026-12-26",
+   "id": "fa511350fdf5",
+   "company": "Merck",
+   "title": "Associate Warehouse Technician",
+   "location": "USA - Nebraska - Omaha",
+   "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Nebraska---Omaha/Associate-Warehouse-Technician_R432559-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 0,
+   "why": "Asks for 13+ years.",
+   "fit": "Your hands-on plant operations internship at Georgetown Water",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 13,
+   "pay": "$40k–63k",
+   "payHigh": 62800,
+   "v": 4,
+   "cats": []
+  },
+  {
+   "id": "8396a906ce04",
+   "company": "Merck",
+   "title": "Specialist, Technical Product Management",
+   "location": "USA - New Jersey - Rahway",
+   "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Specialist--Technical-Product-Management_R414464-1",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
    "score": 0,
    "why": "Asks for 3+ years.",
    "fit": "Your biochemical engineering degree (May 2027)",
-   "kind": "full-time",
    "by": "keywords",
+   "kind": "full-time",
    "years": 3,
    "pay": "",
    "payHigh": 0,
+   "v": 4,
    "cats": [
+    "water",
     "process"
-   ],
-   "v": 4
+   ]
+  },
+  {
+   "id": "cf13ba0edc01",
+   "company": "Smith+Nephew",
+   "title": "Mobile Field Logistics Associate",
+   "location": "US - Cleveland",
+   "url": "https://smithnephew.wd5.myworkdayjobs.com/en-US/External/job/US---Cleveland/Mobile-Field-Logistics-Associate_R93307",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 0,
+   "why": "Supply-chain role, not engineering.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null,
+   "pay": "$20–30/hr",
+   "payHigh": 63003,
+   "v": 4,
+   "cats": [
+    "health",
+    "quality"
+   ]
+  },
+  {
+   "id": "07b926934879",
+   "company": "Natera",
+   "title": "Associate Clinical Oncology Specialist",
+   "location": "Portland, OR",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6307075004",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 0,
+   "why": "Sales or clinical-support role; asks for 2 years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 2,
+   "pay": "$110k–140k",
+   "payHigh": 140000,
+   "v": 4,
+   "cats": [
+    "rnd",
+    "health"
+   ]
+  },
+  {
+   "id": "2d197dea618d",
+   "company": "Natera",
+   "title": "Associate Clinical Oncology Specialist",
+   "location": "Allentown, PA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6307058004",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 0,
+   "why": "Sales or clinical-support role; asks for 2 years.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": 2,
+   "pay": "$110k–130k",
+   "payHigh": 130000,
+   "v": 4,
+   "cats": [
+    "rnd",
+    "health"
+   ]
+  },
+  {
+   "id": "a5637e57cf29",
+   "company": "Natera",
+   "title": "Clinical Field Specialist",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6307077004",
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "score": 0,
+   "why": "Sales or clinical-support role.",
+   "fit": "Your biochemical engineering degree (May 2027)",
+   "by": "keywords",
+   "kind": "full-time",
+   "years": null,
+   "pay": "$165k–190k",
+   "payHigh": 190000,
+   "v": 4,
+   "cats": [
+    "health"
+   ]
   }
  ]
 }
